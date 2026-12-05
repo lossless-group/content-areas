@@ -54,7 +54,7 @@ Schneider Electric sells electrical, automation, control, software, and services
 - **[[content-areas/Blue-Economy/Energy Management]]:** Electrical distribution, power-management, and energy-efficiency technologies. [^2azesf]
 - **[[concepts/Market-Categories/Industrial Automations]]:** Automation and control solutions incorporating robotics, AI, IoT, digital tools, machinery, and software. [^w83p2q]
 - **Secure power and data centers:** UPS systems, prefabricated power, data-center infrastructure, and AI-ready solutions. [^1pzkba]
-- **Software and services:** [[Energy Intelligence]], operational software, and lifecycle services. [^kkz8as] [^608d8x]
+- **Software and services:** [[content-areas/AI-Factories-Datacenters/Concepts/Energy Intelligence]], operational software, and lifecycle services. [^kkz8as] [^608d8x]
 - **[[content-areas/AI-Factories-Datacenters/Concepts/Smart Buildings|Smart Buildings]]:** Building-management and control technologies designed to improve efficiency and sustainability. [^kkz8as]
 - **[[content-areas/AI-Factories-Datacenters/Concepts/Liquid Cooling Systems|Liquid Cooling Systems]]:** Coolant-distribution units and direct-to-chip systems for high-density AI and [[Vocabulary/Graphics Processing Units|GPU]] environments. [^jscqq7] [^ax36ax]
 - **Energy and industrial intelligence:** Architectures connecting electricity, operations, data, software, and AI. [^608d8x]

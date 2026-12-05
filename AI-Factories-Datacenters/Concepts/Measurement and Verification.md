@@ -3,7 +3,7 @@ aliases:
   - Measurement and Verification
   - M&V
 date_created: 2026-10-06
-date_modified: 2026-10-07
+date_modified: 2026-12-04
 image_prompt: A compass, a barometer, a leveler, a thermometer, and other measuring devices are on a table in front of a school building. Robots representing AI Agents are rummaging through, playing with them.
 banner_image: https://ik.imagekit.io/xvpgfijuw/Image-Gin/2026-10/Measurement_and_Verification_banner_image_1791326162760_wu8tN4Vmh.webp
 portrait_image: https://ik.imagekit.io/xvpgfijuw/Image-Gin/2026-10/Measurement_and_Verification_portrait_image_1791326163691_D6IAIVjai.webp
@@ -106,7 +106,7 @@ The exact combined phrase **“Measurement and Verification in Work Order Automa
 [^w2c9ui]: [www.captiatechnology.com › en › resourcesIndustrial Energy Efficiency: ISO 50001 and IPMVP Measurement ...](https://www.captiatechnology.com/en/resources/energy/eficiencia-iso-50001/)
 [7]: [M - V GRFN | PDF](https://www.scribd.com/document/969015354/M-V-GRFN)
 [8]: [Commissioning for Energy Efficiency: Measurement and Verification …](https://hvacprosales.com/hvac-commissioning/measurement-verification/)
-[^u6on9s]: [#energyefficiency #ipmvp #sustainability #energymanagement ...](https://www.linkedin.com/posts/jeroenoudenaarden_energyefficiency-ipmvp-sustainability-activity-7422303173958352897-N7hZ)
+[^u6on9s]: [#Energy-Efficiency #Sustainability #Energy-Management](https://www.linkedin.com/posts/jeroenoudenaarden_energyefficiency-ipmvp-sustainability-activity-7422303173958352897-N7hZ)
 [^escrf8]: [Evo | PDF](https://www.scribd.com/document/968976502/Evo)
 [11]: [Measurement and Verification in Energy Projects | PDF - Scribd](https://www.scribd.com/document/982009114/Measurement-and-Verification)
 [^m6lb88]: [Turning Efficiency Into Evidence - Spacewell](https://spacewell.com/resources/turning-efficiency-into-evidence/)
