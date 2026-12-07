@@ -111,7 +111,7 @@ The boundary is disputed at the facility edge: some market definitions include c
 **Funding**: Carrier announced an investment and technology partnership with ZutaCore on February 18, 2025, focused on HyperCool waterless two-phase direct-to-chip cooling. [^f76psz]  
 **Footprint**: Carrier brings a global HVAC, building-systems, and service footprint to a category that increasingly requires facility-level integration rather than isolated server components. [^f76psz]  
 **Why they're in this category**: Carrier is using its HVAC and thermal-management channel to commercialize ZutaCore’s waterless two-phase direct-to-chip architecture. [^f76psz]  
-**Coverage**: [Global Market Insights, “Data Center Liquid Cooling Market Size & Share 2026–2035”](https://www.gminsights.com/industry-analysis/data-center-liquid-cooling-market) — reports Carrier’s investment and partnership with ZutaCore. [^f76psz]6psz]
+**Coverage**: [Global Market Insights, “Data Center Liquid Cooling Market Size & Share 2026–2035”](https://www.gminsights.com/industry-analysis/data-center-liquid-cooling-market) — reports Carrier’s investment and partnership with ZutaCore. [^f76psz]
 
 # Market Challengers
 

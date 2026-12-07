@@ -168,7 +168,7 @@ Other challengers include [Structure Tone Organization](https://structuretone.co
 **Funding**: Collen recorded EUR 650 million in turnover in 2023 (approximately USD 723 million), reflecting significant scale as the largest data center general contractor in Ireland. [^w580ae] Its funding base is likely composed of retained earnings, commercial debt and project‑specific financing, typical of large private contractors, though details are not specified in cited sources. [^w580ae]  
 **Footprint**: Collen’s experienced data center delivery teams operate across Europe, supported by an in‑house Data Centre Execution (DCEx) team within a Centre of Excellence. [^w580ae] It offers fully integrated design, management and construction services across civil, structural, architectural, mechanical and electrical disciplines, enabling cost refinement at the earliest possible opportunity. [^w580ae] Its strong presence in Ireland and broader European engagements position it as a key challenger to global incumbents in those markets.  
 **Why they’re in this category**: Collen is firmly within the Datacenter Builders category as a leading general contractor with integrated capabilities and a dedicated data center focus, delivering large projects for multinational clients and pushing design‑build innovation in European markets. [^w580ae]  
-**Coverage**: [Data Centre Magazine, “Top 10: Design, Build & Engineering Companies”](https://datacentremagazine.com/top10/top-10-design-build-engineering-companies) [^w580ae]80ae].
+**Coverage**: [Data Centre Magazine, “Top 10: Design, Build & Engineering Companies”](https://datacentremagazine.com/top10/top-10-design-build-engineering-companies) [^w580ae].
 
 #### [ARCO National Construction](https://www.arconational.com)
 

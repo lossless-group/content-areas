@@ -111,7 +111,7 @@ The boundary is disputed at the edges: some market reports include system-integr
 **Funding**: Fluence’s public-company status makes traditional venture-round comparisons inappropriate; the search results do not provide a verified current market capitalization or last-reported revenue figure.  
 **Footprint**: Fluence is identified in market coverage as a principal participant in grid-scale BESS, with a business spanning systems, software, and services. [^2lxxpc] [^qrqn8j]  
 **Why they're in this category**: Fluence’s differentiator is its position as a dedicated storage integrator and optimization-software provider rather than a battery-cell manufacturer, allowing it to participate across project deployment and operational optimization. [^2lxxpc] [^qrqn8j]  
-**Coverage**: [MarketsandMarkets, “Battery Energy Storage System Market Size, Share & Trends”](https://www.marketsandmarkets.com/Market-Reports/battery-energy-storage-system-market-112809494.html). [^2lxxpc]lxxpc]
+**Coverage**: [MarketsandMarkets, “Battery Energy Storage System Market Size, Share & Trends”](https://www.marketsandmarkets.com/Market-Reports/battery-energy-storage-system-market-112809494.html). [^2lxxpc]
 
 #### CATL
 
@@ -119,7 +119,7 @@ The boundary is disputed at the edges: some market reports include system-integr
 **Funding**: CATL is a public battery manufacturer; the search results do not establish a BESS-specific financing round or current market-cap figure.  
 **Footprint**: CATL participates in BESS primarily through battery-cell manufacturing and integrated stationary-storage products, placing it upstream of system integrators and project developers. [^2lxxpc]  
 **Why they're in this category**: CATL matters because battery manufacturing scale and chemistry choice influence the cost, safety, duration, and supply-chain availability of stationary systems. [^2lxxpc]  
-**Coverage**: [Research and Markets, “Battery Energy Storage System Market Size & Forecast to 2030”](https://www.researchandmarkets.com/report/battery-energy-storage). [^979p5v]79p5v]79p5v]
+**Coverage**: [Research and Markets, “Battery Energy Storage System Market Size & Forecast to 2030”](https://www.researchandmarkets.com/report/battery-energy-storage). [^979p5v]
 
 # Market Challengers
 
