@@ -88,7 +88,7 @@ Boundary disputes show up around whether thermal management should encompass who
 ## CAGR and TAM
 
 - Data‑center cooling shows strong but somewhat divergent growth forecasts across analyst firms, illustrating both momentum and sizing uncertainty. [^fzmwc2] [^gd9gp1] [^l4dsk6] [^7r8s7t] [^3dti22] [^xzim7t]  
-  [[Sources/MarketsandMarkets|MarketsandMarkets]] projects the global data‑center cooling market to grow from around USD 11.08 billion in 2025 to USD 24.19 billion by 2032, implying roughly 11.8% CAGR. [^fzmwc2]  
+  [[Sources/Data-Services/MarketsandMarkets|MarketsandMarkets]] projects the global data‑center cooling market to grow from around USD 11.08 billion in 2025 to USD 24.19 billion by 2032, implying roughly 11.8% CAGR. [^fzmwc2]  
   Mordor Intelligence estimates a smaller base—USD 10.80 billion in 2025 and USD 12.41 billion in 2026—but a higher 18.12% CAGR to reach USD 28.54 billion by 2031. [^7r8s7t]  
   Global Market Insights places the 2025 value higher at USD 20.5 billion and expects USD 68.7 billion by 2035 at a 12.3% CAGR, while SNS Insider goes further, forecasting USD 83.54 billion by 2035 at a 14.99% CAGR from a USD 20.73 billion 2025 base. [^l4dsk6] [^3dti22]  
   A business‑report summary via GlobeNewswire cites yet another trajectory—from USD 19.5 billion in 2025 to USD 42.81 billion by 2030 at a 17% CAGR—underscoring disagreement on both baseline and growth rate. [^xzim7t]

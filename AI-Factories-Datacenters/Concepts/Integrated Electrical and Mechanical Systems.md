@@ -177,7 +177,7 @@ The boundary is disputed at the edges: some operators include on-site generation
 #### Claros
 **Stage**: Seed.
 
-**Funding**: [[Claros]] reportedly raised a $30 million seed round led by [[vertical-toolkits/Alternatives/Venture-Capital-Firms/General Catalyst]] and [[Red Cell Partners]].[11]
+**Funding**: [[content-areas/AI-Factories-Datacenters/Organizations/Claros]] reportedly raised a $30 million seed round led by [[vertical-toolkits/Alternatives/Venture-Capital-Firms/General Catalyst]] and [[Red Cell Partners]].[11]
 
 **Footprint**: Claros is described as developing AI data-center power infrastructure, but the available search results do not provide revenue, employee count, customer count, or deployed capacity.[11]
 
