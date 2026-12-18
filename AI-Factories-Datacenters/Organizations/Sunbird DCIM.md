@@ -16,6 +16,9 @@ og_site_name: Sunbird DCIM
 og_last_fetch: 2026-10-04T18:53:13.947Z
 aliases:
   - Sunbird
+events:
+  - event: "2026-09-yotta"
+    role: "Attendee"
 ---
 
 ## Events

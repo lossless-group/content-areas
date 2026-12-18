@@ -1,6 +1,7 @@
 ---
 date_created: 2026-10-04
 date_modified: 2026-10-04
+site_event: "2026-09-yotta"
 url: "https://www.yotta-event.com/"
 og_title: "Yotta 2026 - Yotta 2026"
 og_description: "None"

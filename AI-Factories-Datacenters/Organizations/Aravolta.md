@@ -15,6 +15,9 @@ og_last_fetch: "2026-10-07T04:00:19.324Z"
 site_uuid: 11496151-2037-4fc0-b463-782a7a4d9ac1
 slug: aravolta
 at_semantic_version: 0.0.0.1
+events:
+  - event: "2026-09-yotta"
+    role: "Speaker"
 ---
 
 ## Events

@@ -9,6 +9,9 @@ date_created: 2026-06-03
 date_modified: 2026-11-18
 tags:
   - On-Site-Power-Generators
+events:
+  - event: "2026-09-yotta"
+    role: "Attendee"
 ---
 [[client-content/Hypernova/Files/Portfolio/Aalo Atomics|Aalo Atomics]]
 [[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Data Centers]]

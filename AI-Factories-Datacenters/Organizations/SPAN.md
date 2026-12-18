@@ -14,6 +14,10 @@ og_last_fetch: "2026-10-10T02:31:55.940Z"
 site_uuid: e63f22d7-c4a5-4685-ac3f-45238b593a6c
 slug: span
 at_semantic_version: 0.0.0.1
+events:
+  - event: "2026-09-yotta"
+    role: "Pitched"
+    session: "Innovate Arena: Compute"
 ---
 
 [[content-areas/AI-Factories-Datacenters/Concepts/Integrated Electrical and Mechanical Systems|Integrated Electrical and Mechanical Systems]]

@@ -12,6 +12,9 @@ cf_last_run_retrieval: "2026-10-10T05:35:17.786Z"
 site_uuid: 3f897f1f-1877-49d2-9441-429a12b22a92
 slug: brd-noise-and-vibration-control
 at_semantic_version: 0.0.0.1
+events:
+  - event: "2026-09-yotta"
+    role: "Attendee"
 ---
 
 

@@ -23,6 +23,9 @@ cf_last_run: 2026-10-04T23:19:05.734Z
 cf_last_run_model: Perplexity sonar-pro
 cf_retrieved_source_count: 1
 cf_last_run_retrieval: 2026-10-04T23:19:05.734Z
+events:
+  - event: "2026-09-yotta"
+    role: "Attendee"
 ---
 
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Data Center Infrastructure Management Systems|Data Center Infrastructure Management Systems]]

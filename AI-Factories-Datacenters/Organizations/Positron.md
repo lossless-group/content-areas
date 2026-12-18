@@ -5,6 +5,10 @@ date_created: 2026-10-03
 date_modified: 2026-10-12
 publish: false
 tags: [AI-Factories-Datacenters, Yotta-2026, Compute-Chips-Inference-Clouds]
+events:
+  - event: "2026-09-yotta"
+    role: "Speaker"
+    session: "The Token Wars"
 ---
 
 ## Events

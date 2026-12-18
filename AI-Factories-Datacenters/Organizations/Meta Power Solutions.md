@@ -4,6 +4,9 @@ date_created: 2026-10-03
 date_modified: 2026-10-03
 publish: false
 tags: [AI-Factories-Datacenters, Yotta-2026, Power-Generation-Behind-the-Meter-Onsite]
+events:
+  - event: "2026-09-yotta"
+    role: "Attendee"
 ---
 
 ## Events

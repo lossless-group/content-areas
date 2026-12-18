@@ -16,6 +16,9 @@ og_site_name: HammerHead AI
 og_type: website
 og_last_fetch: 2026-10-04T00:28:45.433Z
 site_name: Hammerhead AI
+events:
+  - event: "2026-09-yotta"
+    role: "Attendee"
 ---
 
 ## Events
