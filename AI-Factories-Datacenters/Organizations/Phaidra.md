@@ -31,7 +31,7 @@ cf_last_run_retrieval: 2026-10-04T23:19:05.734Z
 
 
 ## Events
-- Attended [[Sources/Events/Yotta|Yotta 2026]]
+- Attended [[content-areas/AI-Factories-Datacenters/Sources/Events/Yotta|Yotta 2026]]
 
 %%
 **Lossless Twenty CRM: Yotta 2026** (synced 2026-10-04)
@@ -161,7 +161,7 @@ It is not primarily aimed at small businesses, ordinary office-building users, c
 - **AVEVA industrial software:** An alternative for industrial data integration, visualization, digital twins, and operational optimization.
 - **Traditional DCIM platforms:** Suitable for organizations prioritizing monitoring, asset management, capacity planning, and workflow control over autonomous AI-based optimization.
 
-The available results identify [[content-areas/AI-Factories-Datacenters/Organizations/Schneider Electric|Schneider Electric]], [[content-areas/AI-Factories-Datacenters/Organizations/AVEVA]], Siemens, [[content-areas/AI-Factories-Datacenters/Organizations/Eaton|Eaton]], [[Tooling/AI-Toolkit/AI Infrastructure/Vertiv]], and [[content-areas/AI-Factories-Datacenters/Organizations/Phaidra|Phaidra]] together in the AI-cluster energy-attribution and infrastructure-optimization landscape, but do not provide a reliable head-to-head win-rate comparison. [10]
+The available results identify [[content-areas/AI-Factories-Datacenters/Organizations/Schneider Electric|Schneider Electric]], [[content-areas/AI-Factories-Datacenters/Organizations/AVEVA]], Siemens, [[content-areas/AI-Factories-Datacenters/Organizations/Eaton|Eaton]], [[content-areas/AI-Factories-Datacenters/Toolkit/Vertiv|Vertiv]], and [[content-areas/AI-Factories-Datacenters/Organizations/Phaidra|Phaidra]] together in the AI-cluster energy-attribution and infrastructure-optimization landscape, but do not provide a reliable head-to-head win-rate comparison. [10]
 
 ### Competitor Table
 

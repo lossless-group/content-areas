@@ -119,7 +119,7 @@ As of 2026-10-04,
 - [[Mass Save]]
 - [[organizations/U.S. Department of Energy]]
 - [[Energy Efficiency]]
-- [[Vocabulary/Behavioral Sciences]]
+- [[content-areas/AI-Factories-Datacenters/Vocabulary/Behavioral Sciences|Behavioral Sciences]]
 - [[Fuel Economy Standards]]
 
 

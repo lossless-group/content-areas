@@ -8,7 +8,7 @@ tags: [AI-Factories-Datacenters, Yotta-2026, Cooling-Thermal]
 ---
 
 ## Events
-- Hosted a session at [[Sources/Events/Yotta|Yotta 2026]]
+- Hosted a session at [[content-areas/AI-Factories-Datacenters/Sources/Events/Yotta|Yotta 2026]]
 
 %%
 **Lossless Twenty CRM: Yotta 2026** (synced 2026-10-04)

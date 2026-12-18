@@ -25,8 +25,8 @@ cf_retrieved_source_count: 1
 cf_last_run_retrieval: 2026-10-06T03:40:33.869Z
 ---
 
-[[Vocabulary/Small Scale Nuclear|Small Scale Nuclear]]
-[[concepts/Explainers for AI/On-Site Power Generation|On-Site Power Generation]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Small Scale Nuclear|Small Scale Nuclear]]
+[[content-areas/AI-Factories-Datacenters/Concepts/On-Site Power Generation|On-Site Power Generation]]
 [[essays/The AI Model Wars|The AI Model Wars]]
 
 # Blykalla

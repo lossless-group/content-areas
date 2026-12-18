@@ -69,7 +69,7 @@ Its operating model emphasizes Lean management, multidisciplinary project contro
 - **Safety, quality, risk management, and site supervision.** [^E4]
 - **Specialized market expertise**, including data centers, healthcare, education, aviation, sports, and industrial facilities. [^bhx61r] [^eqnqn5]
 
-Turner’s data-center relevance fits naturally with [[Vocabulary/Data Centers|Data Centers]], where it competes with other large builders serving hyperscale and mission-critical infrastructure. [^eqnqn5] [^1l0m7s]
+Turner’s data-center relevance fits naturally with [[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Data Centers]], where it competes with other large builders serving hyperscale and mission-critical infrastructure. [^eqnqn5] [^1l0m7s]
 
 ## Product Roadmap / Announcements
 
@@ -130,7 +130,7 @@ It is not a practical fit for small residential remodels, individual homeowners 
 ## Viable Alternatives
 
 - **DPR Construction:** Large U.S. construction manager and general contractor competing for technically complex commercial, healthcare, life-sciences, and data-center work.
-- **Holder Construction:** Major U.S. builder with strong [[Vocabulary/Data Centers|data-center]] and mission-critical infrastructure capabilities.
+- **Holder Construction:** Major U.S. builder with strong [[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|data-center]] and mission-critical infrastructure capabilities.
 - **[[content-areas/AI-Factories-Datacenters/Organizations/HITT Contracting|HITT Contracting]]:** National commercial construction and construction-management firm competing in institutional and mission-critical projects.
 - **Clayco:** Design-build and construction firm active in industrial, manufacturing, data-center, and commercial facilities.
 - **Whiting-Turner Contracting:** Large U.S. general contractor competing across commercial, institutional, and industrial construction.

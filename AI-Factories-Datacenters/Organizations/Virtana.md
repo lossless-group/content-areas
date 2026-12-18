@@ -26,7 +26,7 @@ cf_retrieved_source_count: 1
 cf_last_run_retrieval: 2026-10-05T00:02:02.171Z
 ---
 
-[[Vocabulary/Real-World Telemetry]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Real-World Telemetry|Real-World Telemetry]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Datacenter Operations]]
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]]
 [[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|Hyperscale Datacenters]]
@@ -41,9 +41,9 @@ Virtana is a hybrid and multi-cloud observability platform that correlates telem
 - **[[System Dependency Graph]]:** Continuously maps relationships across applications, services, Kubernetes, infrastructure, networks, storage, cloud resources, data pipelines, and AI workloads. [^4xqfw3]
 - **[[Full-Stack Telemetry]]:** Collects and correlates metrics, logs, traces, events, topology, and infrastructure signals across operational domains. [^4xqfw3] [^2b2fp5]
 - **Event Intelligence:** Correlates deployment events, configuration changes, and operational behavior to separate symptoms from underlying constraints. [^4xqfw3]
-- **[[concepts/Explainers for AI/Diagnostic AI Agents]]:** Investigate incidents and identify evidence-backed root cause using system-wide dependencies and live operational evidence. [^4xqfw3] [^ykjuy9]
-- **[[Tooling/AI-Toolkit/AI Infrastructure/Remediation Agents]]:** Recommend or execute governed corrective actions through policies and workflows. [^4xqfw3]
-- **[[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|AI-Factory]] observability:** Connects [[Vocabulary/Graphics Processing Units|GPU]] utilization, health, power, and cost to workloads, applications, data movement, storage, networks, Kubernetes, training, and inference. [^ykjuy9]
+- **[[content-areas/AI-Factories-Datacenters/Concepts/Diagnostic AI Agents|Diagnostic AI Agents]]:** Investigate incidents and identify evidence-backed root cause using system-wide dependencies and live operational evidence. [^4xqfw3] [^ykjuy9]
+- **[[content-areas/AI-Factories-Datacenters/Toolkit/Remediation Agents|Remediation Agents]]:** Recommend or execute governed corrective actions through policies and workflows. [^4xqfw3]
+- **[[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|AI-Factory]] observability:** Connects [[content-areas/AI-Factories-Datacenters/Vocabulary/Graphics Processing Units|GPU]] utilization, health, power, and cost to workloads, applications, data movement, storage, networks, Kubernetes, training, and inference. [^ykjuy9]
 - **Hybrid deployment:** Supports SaaS and self-hosted deployment, including customer-controlled environments. [^2djaf6]
 - **Agent and API access:** Provides natural-language troubleshooting, policy authoring, documentation assistance, and a metrics service for retrieving time-series data. [^2b2fp5] [^5dzbp7]
 
@@ -52,8 +52,8 @@ Virtana is a hybrid and multi-cloud observability platform that correlates telem
 As of October 5, 2026,
 
 - **September 28, 2026:** Virtana announced that it won SiliconANGLE’s 2026 TechForward Award in the AI-Driven Cloud Infrastructure category. [^nr8aon]
-- **September 25, 2026:** Virtana published an overview of its [[concepts/Explainers for AI/Agentic Observability]] approach for AI infrastructure teams, centered on an “Observe, Reason and Act” model. [^x0mzom]
-- **September 24, 2026:** Virtana published updated [[Vocabulary/Dev Ops|DevOps]] Monitoring material describing system-aware observability and governed remediation agents. [^4xqfw3]
+- **September 25, 2026:** Virtana published an overview of its [[content-areas/AI-Factories-Datacenters/Concepts/Agentic Observability|Agentic Observability]] approach for AI infrastructure teams, centered on an “Observe, Reason and Act” model. [^x0mzom]
+- **September 24, 2026:** Virtana published updated [[content-areas/AI-Factories-Datacenters/Vocabulary/Dev Ops|DevOps]] Monitoring material describing system-aware observability and governed remediation agents. [^4xqfw3]
 - **September 18, 2026:** Virtana published GPU-monitoring material covering vendor-agnostic telemetry, AI-factory dependencies, and diagnostic agents. [^ykjuy9]
 
 ## Recent Developments
@@ -109,11 +109,11 @@ It is not a natural fit for small teams seeking a simple single-application moni
 
 ## Viable Alternatives
 
-- **[[Tooling/Data Utilities/DataDog|DataDog]]:** A broad cloud monitoring and observability alternative for teams seeking integrated infrastructure, application, and service monitoring.
+- **[[content-areas/AI-Factories-Datacenters/Toolkit/DataDog|DataDog]]:** A broad cloud monitoring and observability alternative for teams seeking integrated infrastructure, application, and service monitoring.
 - **[[content-areas/AI-Factories-Datacenters/Organizations/Dynatrace]]:** An enterprise observability alternative emphasizing automated dependency analysis and application intelligence.
 - **[[New Relic]]:** A developer-oriented observability alternative covering application performance, infrastructure, logs, and user experience.
 - **[[Splunk Observability]]:** An enterprise monitoring alternative combining infrastructure, application, and operational analytics.
-- **[[Tooling/AI-Toolkit/AI Infrastructure/ScienceLogic]]:** An IT operations and AIOps alternative focused on hybrid infrastructure discovery, monitoring, and event correlation.
+- **[[content-areas/AI-Factories-Datacenters/Toolkit/ScienceLogic|ScienceLogic]]:** An IT operations and AIOps alternative focused on hybrid infrastructure discovery, monitoring, and event correlation.
 
 ## Competitor Table
 

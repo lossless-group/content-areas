@@ -72,7 +72,7 @@ As of October 6, 2026,
 
 ## Category, Market Size, and Category Growth
 
-LiquidStack operates in **data-center liquid cooling**, specifically direct-to-chip cooling infrastructure and coolant distribution units for high-density AI [[Vocabulary/Compute in AI ML|Compute in AI ML]]. [^hw09xx] [^x5w4fy] The available results include a market estimate of **$23.23 billion** for the AI data-center liquid-cooling market, but the result does not identify a sufficiently authoritative analyst source, so it should be treated as unverified rather than as a firm market-size figure. [^bctui3]
+LiquidStack operates in **data-center liquid cooling**, specifically direct-to-chip cooling infrastructure and coolant distribution units for high-density AI [[content-areas/AI-Factories-Datacenters/Vocabulary/Compute in AI ML|Compute in AI ML]]. [^hw09xx] [^x5w4fy] The available results include a market estimate of **$23.23 billion** for the AI data-center liquid-cooling market, but the result does not identify a sufficiently authoritative analyst source, so it should be treated as unverified rather than as a firm market-size figure. [^bctui3]
 
 The category is being driven by increasing AI accelerator performance and rack densities, which are creating demand for higher-capacity and more flexible liquid-cooling systems. [^hw09xx] [^6o2tx9]
 
@@ -100,7 +100,7 @@ It is not a conventional software product, consumer cooling product, or low-dens
 ## Viable Alternatives
 
 - **[[CoolIT Systems]]** — A direct competitor in liquid-cooling infrastructure and coolant distribution for high-density data centers; no comparative product details were found in the available results.
-- **[[Tooling/AI-Toolkit/AI Infrastructure/Vertiv]]** — A major data-center power and cooling infrastructure provider; no LiquidStack-specific comparison was found in the available results.
+- **[[content-areas/AI-Factories-Datacenters/Toolkit/Vertiv|Vertiv]]** — A major data-center power and cooling infrastructure provider; no LiquidStack-specific comparison was found in the available results.
 - **[[content-areas/AI-Factories-Datacenters/Organizations/Schneider Electric|Schneider Electric]]** — Provides data-center thermal-management infrastructure and liquid-cooling solutions; no product-level comparison was found in the available results.
 - **[[ZutaCore]]** — A liquid-cooling company serving high-density computing; no directly comparable specifications were found in the available results.
 - **[[content-areas/AI-Factories-Datacenters/Organizations/Submer Group|Submer]]** — A data-center liquid-cooling provider; no directly comparable specifications were found in the available results.

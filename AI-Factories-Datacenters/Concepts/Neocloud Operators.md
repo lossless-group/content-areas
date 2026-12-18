@@ -21,10 +21,10 @@ for_clients:
   - Edviro
 ---
 
-[[Tooling/AI-Toolkit/AI Infrastructure/Lambda Labs|Lambda Labs]]
-[[Tooling/AI-Toolkit/AI Infrastructure/Modal|Modal]]
-[[Tooling/Software Development/Cloud Infrastructure/Vercel|Vercel]]
-[[Tooling/Software Development/Cloud Infrastructure/Replit|Replit]]
+[[content-areas/AI-Factories-Datacenters/Toolkit/Lambda Labs|Lambda Labs]]
+[[content-areas/AI-Factories-Datacenters/Toolkit/Modal|Modal]]
+[[content-areas/AI-Factories-Datacenters/Toolkit/Vercel|Vercel]]
+[[content-areas/AI-Factories-Datacenters/Toolkit/Replit|Replit]]
 
 # Neocloud Operators
 
@@ -159,10 +159,10 @@ The following table summarizes key challenger entities and their roles in the ca
 | -------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [Crusoe](https://www.crusoe.ai/)             | Vertically integrated neocloud operator offering Crusoe Cloud and Crusoe Spark modular data centers, with a mission to align high‑performance AI compute with climate goals through renewable energy, advanced cooling, and in‑house manufacturing. [^mgvm0v] [^z5xkd5] [^7jowi2] [^p7agdw]                                 |
 | [Voltage Park](https://www.voltagepark.com/) | AI infrastructure provider operating bare‑metal GPU clusters with NVIDIA HGX H100 and Blackwell GPUs in Tier 3+ data centers, and offering an AI Factory platform that integrates hardware, orchestration software, and security for enterprises. [^u31kaf] [^m9wwsl] [^4umvjt] [^v4e4z9]                                   |
-| [Together AI](https://www.together.ai/)      | [[Tooling/AI-Toolkit/AI Infrastructure/Together AI\|Together AI]]:  AI‑native cloud platform providing self‑serve GPU clusters, optimized kernels, and model inference APIs, and co‑building a 36,000‑GPU NVIDIA GB200 cluster with Hypertec Cloud to create an “AI acceleration supercloud.” [^3f02sp] [^2a4pi7] [^ynlu1a] |
+| [Together AI](https://www.together.ai/)      | [[content-areas/AI-Factories-Datacenters/Toolkit/Together AI\|Together AI]]:  AI‑native cloud platform providing self‑serve GPU clusters, optimized kernels, and model inference APIs, and co‑building a 36,000‑GPU NVIDIA GB200 cluster with Hypertec Cloud to create an “AI acceleration supercloud.” [^3f02sp] [^2a4pi7] [^ynlu1a] |
 | [Hypertec Cloud](https://hypertec.com/)      | Infrastructure compute and data‑center partner collaborating with Together AI to build large GB200 clusters, providing the physical data‑center and networking foundation for neocloud‑scale GPU deployments. [^ynlu1a]                                                                                                     |
 | [NexGen Cloud](https://www.nexgencloud.com/) | Sustainable European cloud IaaS provider operating Hyperstack, an NVIDIA GPU‑accelerated cloud platform that offers direct‑to‑compute access for European scale‑ups at up to 75 percent lower cost than legacy cloud providers. [^m2wq4p]                                                                                   |
-| [Runpod](https://runpod.io/)                 | [[Tooling/AI-Toolkit/AI Infrastructure/RunPod\|RunPod]]: GPU‑focused cloud provider offering community, secure, and serverless GPU compute at granular prices, with SOC 2‑compliant secure cloud options and flexible billing models suited to both experimentation and production workloads. [^fru0mo]                     |
+| [Runpod](https://runpod.io/)                 | [[content-areas/AI-Factories-Datacenters/Toolkit/RunPod\|RunPod]]: GPU‑focused cloud provider offering community, secure, and serverless GPU compute at granular prices, with SOC 2‑compliant secure cloud options and flexible billing models suited to both experimentation and production workloads. [^fru0mo]                     |
 
 These challengers are notable for their diverse strategic angles. Crusoe differentiates on climate alignment, vertical integration, and energy‑first design. [^mgvm0v] [^z5xkd5] [^7jowi2] [^p7agdw] Voltage Park competes on performance, cost, and a modular AI Factory stack that seeks to remove complexity and vendor lock‑in. [^u31kaf] [^m9wwsl] [^4umvjt] [^v4e4z9] Together AI builds an AI‑native cloud from the perspective of researchers, focusing on kernel optimization and model APIs. [^3f02sp] [^2a4pi7] [^ynlu1a] NexGen Cloud leverages European regulatory and sustainability positioning, while Runpod targets developers and smaller teams with flexible GPU marketplaces. [^fru0mo] [^m2wq4p]
 

@@ -1,0 +1,29 @@
+filters:
+  and:
+    - file.hasProperty("copied_from")
+    - file.ext == "md"
+properties:
+  copied_from:
+    displayName: Copied from
+  rewrite_status:
+    displayName: Rewrite
+  file.folder:
+    displayName: Where
+views:
+  - type: table
+    name: Needs a rewrite
+    filters:
+      and:
+        - rewrite_status == "Needs-Rewrite"
+    order:
+      - file.name
+      - file.folder
+      - note.copied_from
+      - note.rewrite_status
+  - type: table
+    name: All copies
+    order:
+      - file.name
+      - file.folder
+      - note.copied_from
+      - note.rewrite_status

@@ -16,9 +16,9 @@ tags:
 ---
 
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Manufacturing Automation|Advanced Manufacturing]]
-[[concepts/AI-Powered Supply Chains|Supply Chain AI]]
+[[content-areas/AI-Factories-Datacenters/Concepts/AI-Powered Supply Chains|Supply Chain AI]]
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Industrial Automations]]
-[[Tooling/AI-Toolkit/AI Infrastructure/Remediation Agents]]
+[[content-areas/AI-Factories-Datacenters/Toolkit/Remediation Agents|Remediation Agents]]
 
 # Defining and Describing Industrial Operations
 

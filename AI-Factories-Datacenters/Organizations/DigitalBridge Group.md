@@ -18,4 +18,4 @@ at_semantic_version: 0.0.0.1
 ---
 Formerly: Colony Capital
 
-[[Vocabulary/Private Markets|Private Markets]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Private Markets|Private Markets]]

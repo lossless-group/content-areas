@@ -9,8 +9,8 @@ tags:
 ---
 https://www.epa.gov/data/data-center-optimization-initiative
 
-[[concepts/Explainers for AI/AI Doomerism|AI Doomerism]]
+[[content-areas/AI-Factories-Datacenters/Concepts/AI Doomerism|AI Doomerism]]
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]]
-[[concepts/Explainers for AI/AI Cloud Infrastructure|AI Cloud Infrastructure]]
-[[Vocabulary/Cloud Infrastructure|Cloud Infrastructure]]
+[[content-areas/AI-Factories-Datacenters/Concepts/AI Cloud Infrastructure|AI Cloud Infrastructure]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Cloud Infrastructure|Cloud Infrastructure]]
 

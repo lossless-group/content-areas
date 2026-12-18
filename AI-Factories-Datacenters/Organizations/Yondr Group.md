@@ -27,7 +27,7 @@ cf_last_run_retrieval: 2026-10-10T05:55:27.294Z
 
 [[content-areas/AI-Factories-Datacenters/Concepts/Data Center Operators|Datacenter Operators]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Datacenter Builders|Datacenter Builders]]
-[[concepts/Build-to-Suit Development|Build-to-Suit]]
+[[content-areas/AI-Factories-Datacenters/Concepts/Build-to-Suit Development|Build-to-Suit]]
 
 # Yondr Group
 
@@ -49,7 +49,7 @@ Core features, in priority order:
 - Standardized operational reporting, including centralized live HSE dashboards and a “single source of truth” for performance data. [^0jgiw1]
 - More than 420 MW of capacity committed to hyperscale customers, with potential capacity exceeding 1 GW, according to a 2026 transaction report. [^68zz7k]
 
-Yondr’s assets fit the broader category of [[Vocabulary/Data Centers|Data Centers]], with campuses developed across multiple markets and operated as institutional digital infrastructure. [^E1] [^68zz7k]
+Yondr’s assets fit the broader category of [[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Data Centers]], with campuses developed across multiple markets and operated as institutional digital infrastructure. [^E1] [^68zz7k]
 
 ## Product Roadmap / Announcements
 
@@ -87,7 +87,7 @@ Reported or associated investors:
 - [[Cerberus Capital Management]] [^e7ntoy]
 - [[content-areas/AI-Factories-Datacenters/Organizations/DigitalBridge Group|DigitalBridge]] [^68zz7k]
 - GLIL Infrastructure [^l3f9cs]
-- [[La Caisse]] [^68zz7k]
+- [[content-areas/AI-Factories-Datacenters/Toolkit/La Caisse|La Caisse]] [^68zz7k]
 - Marubeni Corporation [^472d1f]
 
 ## Notable Team Members

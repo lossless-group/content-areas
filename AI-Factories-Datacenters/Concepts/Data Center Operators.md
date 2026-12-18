@@ -11,9 +11,9 @@ for_clients:
 
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]]
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Integrated Design-Build|Integrated Design-Build]]
-[[Vocabulary/Data Centers|Datacenters]]
-[[concepts/Explainers for AI/AI Compute Cloud Providers|AI Compute Cloud Providers]]
-[[concepts/Explainers for AI/AI-Ready Infrastructure|AI-Ready Infrastructure]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Datacenters]]
+[[content-areas/AI-Factories-Datacenters/Concepts/AI Compute Cloud Providers|AI Compute Cloud Providers]]
+[[content-areas/AI-Factories-Datacenters/Concepts/AI-Ready Infrastructure|AI-Ready Infrastructure]]
 
 # Data Center Operators: Global Market Category Profile
 
@@ -149,7 +149,7 @@ A concise comparative view of leading challengers can clarify their positioning:
 
 #### [STACK Infrastructure](https://www.stackinfra.com)
 
-**Stage**: Scale‑up, PE‑backed developer and operator, active securitization program. [^neh4qm] [^wsh911] STACK is backed by [[IPI Partners]], a global investment platform focused exclusively on digital infrastructure and other technology and connectivity‑related real assets, and has executed multiple securitizations and green financings since 2019. [^wsh911]
+**Stage**: Scale‑up, PE‑backed developer and operator, active securitization program. [^neh4qm] [^wsh911] STACK is backed by [[content-areas/AI-Factories-Datacenters/Toolkit/IPI Partners|IPI Partners]], a global investment platform focused exclusively on digital infrastructure and other technology and connectivity‑related real assets, and has executed multiple securitizations and green financings since 2019. [^wsh911]
 
 **Funding**: STACK has secured financing exceeding USD 11 billion to fund the development of its global portfolio of scalable campuses, including green financing of USD 3.3 billion specifically earmarked for sustainable data center development. [^wsh911] In March 2024, STACK announced the issuance of USD 240 million in green securitized notes at the lowest blended spread over the treasury rate of any data center issuer since October 2021, representing the fourth securitization program funding event within 12 months and the eighth since 2019. [^neh4qm] Its notes are rated “A‑” by [[Standard & Poor’s]], reflecting a strong credit profile and investor confidence in data center cash flows and [[content-areas/Finance/Private-Markets/Concepts/Environmental, Social, Governance|ESG]] performance. [^neh4qm] STACK has also developed a global [[content-areas/Blue-Economy/Concepts/Sustainable Financing Framework]] aligning with [[Green and Social Impact Loan Principles]] to streamline qualification for sustainable financing and support continued access to green capital. [^wsh911]
 
@@ -163,7 +163,7 @@ A concise comparative view of leading challengers can clarify their positioning:
 
 #### [Vantage Data Centers](https://vantage-dc.com)
 
-**Stage**: Scale‑up hyperscale campus operator, heavily funded by infrastructure and private equity investors. [^rj1m09] Vantage was originally launched by [[Silver Lake]] in 2010 and is now backed by [[content-areas/AI-Factories-Datacenters/Organizations/DigitalBridge Group]] and other investors through substantial equity and debt financing. [^rj1m09]
+**Stage**: Scale‑up hyperscale campus operator, heavily funded by infrastructure and private equity investors. [^rj1m09] Vantage was originally launched by [[content-areas/AI-Factories-Datacenters/Toolkit/Silver Lake|Silver Lake]] in 2010 and is now backed by [[content-areas/AI-Factories-Datacenters/Organizations/DigitalBridge Group]] and other investors through substantial equity and debt financing. [^rj1m09]
 
 **Funding**: Vantage reported securing more than USD 13 billion in debt and equity investments in 2024, supporting additions of new markets and expansions in existing markets. [^rj1m09] This includes a USD 9.2 billion equity investment led by investment vehicles managed by DigitalBridge Group and Silver Lake, which increased from an initial USD 6.4 billion announcement, a EUR 1.4 billion investment from GIC and MEAG for Vantage’s EMEA platform, a GBP 600 million asset‑backed securitization representing the region’s first asset‑backed securitization of a data center, and a USD 3 billion green loan led by Wells Fargo to fund at least eight new and existing data center sites in North America. [^rj1m09] Its APAC platform received a USD 64 million loan from CTBC Bank and Cathay United Bank, completing the first greenfield hyperscale data center financing transaction in Taiwan, and Vantage issued its inaugural bonds in the Asia-Pacific region. [^rj1m09]
 

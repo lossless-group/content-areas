@@ -16,7 +16,7 @@ tags:
   - AI-Factories-Datacenters
 ---
 
-[[Vocabulary/Data Centers|Datacenters]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Datacenters]]
 
 [[content-areas/AI-Factories-Datacenters/Organizations/Edviro|Edviro]]
 
@@ -77,12 +77,12 @@ A containerized data center is a modular facility housed in a transportable encl
   - **Monolithic capacity expansion**: adding a large tranche of capacity through a single integrated build rather than staged modules. [^hsm678]
 
 - **Adjacent terms**
-  - [[Vocabulary/Edge Computing|Edge Computing]]
+  - [[content-areas/AI-Factories-Datacenters/Vocabulary/Edge Computing|Edge Computing]]
   - [[Prefabricated Construction]]
   - [[Data Center Infrastructure]]
   - [[Hyperscale Data Centers]]
   - [[High-Performance Computing]]
-  - [[concepts/Technology Adoption Curves]]
+  - [[content-areas/AI-Factories-Datacenters/Concepts/Technology Adoption Curves|Technology Adoption Curves]]
 
 # Usage in Practice
 

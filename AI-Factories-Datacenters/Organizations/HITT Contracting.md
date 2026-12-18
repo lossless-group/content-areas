@@ -107,7 +107,7 @@ HITT is not a conventional software product, self-service marketplace, or small-
 |---|---|
 | [Turner Construction](https://www.turnerconstruction.com/) | Large U.S. general contractor competing for major commercial, institutional, healthcare, and mission-critical projects. |
 | [DPR Construction](https://www.dpr.com/) | National contractor focused on complex commercial, healthcare, life-sciences, and technology-related construction. |
-| [Holder Construction](https://www.holderconstruction.com/) | Major U.S. builder competing in large commercial and data-center construction, a category that includes [[Vocabulary/Data Centers|Data Centers]]. |
+| [Holder Construction](https://www.holderconstruction.com/) | Major U.S. builder competing in large commercial and data-center construction, a category that includes [[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Data Centers]]. |
 | [Clayco](https://claycorp.com/) | Integrated design-build and construction company serving industrial, commercial, and advanced-manufacturing clients. |
 | [Skanska USA](https://www.usa.skanska.com/) | National construction and development company serving building, infrastructure, healthcare, and institutional markets. |
 

@@ -39,7 +39,7 @@ Etalytics targets operators of data centers and energy-intensive industrial site
 
 Core features:
 
-- **Physics-based [[content-areas/AI-Factories-Datacenters/Market-Categories/Digital Twins|Digital Twins]]:** [[concepts/Explainers for AI/Physics-Based Models|Physics-Based Models]] and equipment, system topology, operating relationships, load, environmental conditions, and expected system behavior. [^hy2jjt]
+- **Physics-based [[content-areas/AI-Factories-Datacenters/Market-Categories/Digital Twins|Digital Twins]]:** [[content-areas/AI-Factories-Datacenters/Concepts/Physics-Based Models|Physics-Based Models]] and equipment, system topology, operating relationships, load, environmental conditions, and expected system behavior. [^hy2jjt]
 - **Predictive analytics:** Uses operational data and equipment behavior to assess current performance and anticipate more efficient operating points. [^hy2jjt]
 - **Automated setpoint optimization:** Calculates and writes optimized control settings back to the building-management system; one reported deployment recalculates settings every two to three minutes. [^fzxod6]
 - **Cooling optimization:** Optimizes variables such as cooling-tower outlet temperature and recooling-pump flow. [^x6dy5n]

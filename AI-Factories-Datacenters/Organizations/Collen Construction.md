@@ -18,7 +18,7 @@ cf_last_run_model: Perplexity sonar-pro
 
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]]
 [[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|Hyperscale Datacenters]]
-[[Vocabulary/Data Centers|Data Centers]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Data Centers]]
 
 # Collen Construction
 

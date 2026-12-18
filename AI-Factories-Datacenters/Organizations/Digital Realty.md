@@ -26,7 +26,7 @@ cf_retrieved_source_count: 2
 cf_last_run_retrieval: 2026-10-07T01:02:05.231Z
 ---
 
-[[Vocabulary/Data Centers|Datacenters]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Datacenters]]
 [[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|AI Factories]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Colocation Services|Colocation Services]]
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]]
@@ -47,8 +47,8 @@ Priority features:
 - **Interconnection:** Cross-connects, ServiceFabric, and bulk-fiber connectivity for linking customers, clouds, and networks. [^v5k8h1]
 - **[[content-areas/AI-Factories-Datacenters/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]] capacity:** Large data-center deployments for cloud and AI customers. [^v5k8h1]
 - **PlatformDIGITAL:** A global platform for secure data collaboration and distributed infrastructure. [^9x13nk] [^E1]
-- **[[concepts/Explainers for AI/AI-Ready Infrastructure]]:** Facilities and architecture designed to support emerging AI workloads. [^9x13nk]
-- **Programmable control:** [[ServiceFabric]] [[concepts/Explainers for AI/Model Context Protocol|MCP]] provides [[Vocabulary/AI Native Applications|AI-Native]] programmable control across more than 800 data centers. [^gxu2y2]
+- **[[content-areas/AI-Factories-Datacenters/Concepts/AI-Ready Infrastructure|AI-Ready Infrastructure]]:** Facilities and architecture designed to support emerging AI workloads. [^9x13nk]
+- **Programmable control:** [[ServiceFabric]] [[content-areas/AI-Factories-Datacenters/Concepts/Model Context Protocol|MCP]] provides [[content-areas/AI-Factories-Datacenters/Vocabulary/AI Native Applications|AI-Native]] programmable control across more than 800 data centers. [^gxu2y2]
 - **Global footprint:** A worldwide data-center portfolio serving multiple major digital-infrastructure markets. [^E1]
 
 ## Screenshots
@@ -111,7 +111,7 @@ Public reporting indicates that hyperscale lease rates varied by contract and ma
 
 ## Revenue Trajectory Estimates
 
-The supplied entity profile reports annual revenue of **$6.112692 billion**. [^E1] Digital Realty’s second-quarter 2026 bookings were reported at $307 million of annualized [[Vocabulary/Generally Accepted Accounting Principles]] base rent at 100% share, including $208 million at Digital Realty’s share. [^ok801c]
+The supplied entity profile reports annual revenue of **$6.112692 billion**. [^E1] Digital Realty’s second-quarter 2026 bookings were reported at $307 million of annualized [[content-areas/AI-Factories-Datacenters/Vocabulary/Generally Accepted Accounting Principles|Generally Accepted Accounting Principles]] base rent at 100% share, including $208 million at Digital Realty’s share. [^ok801c]
 
 # Competitive Landscape
 
@@ -127,7 +127,7 @@ It is not a low-cost, self-service hosting product for small workloads that need
 - **[[content-areas/AI-Factories-Datacenters/Organizations/CyrusOne|CyrusOne]]** — A data-center operator focused heavily on hyperscale and enterprise capacity.
 - **[[content-areas/AI-Factories-Datacenters/Organizations/STACK Infrastructure|STACK Infrastructure]]** — A competing provider of hyperscale and enterprise data-center capacity.
 - **[[content-areas/AI-Factories-Datacenters/Organizations/Cologix|Cologix]]** — A colocation and interconnection provider competing for enterprise, carrier, and cloud-connectivity workloads.
-- **[[Tooling/AI-Toolkit/AI Infrastructure/Flexential|Flexential]]** — A colocation and connectivity provider serving enterprise, cloud, and network customers.
+- **[[content-areas/AI-Factories-Datacenters/Toolkit/Flexential|Flexential]]** — A colocation and connectivity provider serving enterprise, cloud, and network customers.
 
 ## Competitor Table
 

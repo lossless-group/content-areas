@@ -19,7 +19,7 @@ for_clients:
 
 [[content-areas/AI-Factories-Datacenters/Organizations/Schneider Electric|Schneider Electric]]
 [[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|AI Factories]]
-[[Vocabulary/Data Centers|Datacenters]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Datacenters]]
 [[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|Hyperscale Datacenters]]
 
 # Snapshot
@@ -81,7 +81,7 @@ The boundary is disputed at the edges: some operators include on-site generation
 # Market Incumbents
 
 - [Schneider Electric](https://www.se.com) — Global electrical distribution, UPS, power-management, cooling, and data-center infrastructure provider serving hyperscale, colocation, and enterprise facilities.
-- [Vertiv](https://www.vertiv.com) — [[Tooling/AI-Toolkit/AI Infrastructure/Vertiv]] — Public critical-digital-infrastructure company spanning power, thermal management, modular systems, monitoring, and lifecycle services for data centers.
+- [Vertiv](https://www.vertiv.com) — [[content-areas/AI-Factories-Datacenters/Toolkit/Vertiv|Vertiv]] — Public critical-digital-infrastructure company spanning power, thermal management, modular systems, monitoring, and lifecycle services for data centers.
 - [Eaton](https://www.eaton.com) — Large electrical-equipment incumbent supplying switchgear, UPS, power distribution, energy-management, and data-center electrical systems.
 - [Johnson Controls](https://www.johnsoncontrols.com) — Building-systems incumbent supplying chillers, controls, automation, fire/life-safety, and data-center cooling infrastructure.
 - [Siemens](https://www.siemens.com) — Global electrification, automation, building-controls, and industrial-infrastructure supplier relevant to data-center power and facility integration.
@@ -177,7 +177,7 @@ The boundary is disputed at the edges: some operators include on-site generation
 #### Claros
 **Stage**: Seed.
 
-**Funding**: [[content-areas/AI-Factories-Datacenters/Organizations/Claros]] reportedly raised a $30 million seed round led by [[vertical-toolkits/Alternatives/Venture-Capital-Firms/General Catalyst]] and [[Red Cell Partners]].[11]
+**Funding**: [[content-areas/AI-Factories-Datacenters/Organizations/Claros]] reportedly raised a $30 million seed round led by [[content-areas/AI-Factories-Datacenters/Toolkit/General Catalyst|General Catalyst]] and [[content-areas/AI-Factories-Datacenters/Toolkit/Red Cell Partners|Red Cell Partners]].[11]
 
 **Footprint**: Claros is described as developing AI data-center power infrastructure, but the available search results do not provide revenue, employee count, customer count, or deployed capacity.[11]
 
@@ -199,7 +199,7 @@ The boundary is disputed at the edges: some operators include on-site generation
 #### ZutaCore
 **Stage**: Series C / growth-stage private company; included here because its product thesis is still an early category-redefinition bet even though its funding stage is beyond the strict Innovator definition.
 
-**Funding**: [[ZutaCore]] reportedly raised $100 million in June 2026 in a round involving Mitsubishi Electric, [[vertical-toolkits/Alternatives/Venture-Capital-Firms/Carrier Ventures]], Samsung Ventures, and additional investors.[7]
+**Funding**: [[ZutaCore]] reportedly raised $100 million in June 2026 in a round involving Mitsubishi Electric, [[content-areas/AI-Factories-Datacenters/Toolkit/Carrier Ventures|Carrier Ventures]], Samsung Ventures, and additional investors.[7]
 
 **Footprint**: ZutaCore provides waterless two-phase direct-to-chip cooling for AI/HPC data centers; the available search results do not provide customer count, revenue, or employee count.[7]
 
@@ -268,7 +268,7 @@ The boundary is disputed at the edges: some operators include on-site generation
 - **[[Direct-to-Chip Liquid Cooling]]** — Thermal infrastructure that removes heat directly from processors rather than relying solely on room-level air cooling.
 - **[[Immersion Cooling]]** — A mechanical architecture in which servers or components are submerged in dielectric fluid.
 - **[[Data-Center Power Infrastructure]]** — Utility interconnection, generation, transformers, switchgear, UPS, batteries, and distribution systems serving critical compute.
-- **[[concepts/Explainers for AI/High-Density Compute]]** — AI and HPC workloads whose rack power and thermal loads exceed conventional enterprise data-center assumptions.
+- **[[content-areas/AI-Factories-Datacenters/Concepts/High-Density Compute|High-Density Compute]]** — AI and HPC workloads whose rack power and thermal loads exceed conventional enterprise data-center assumptions.
 - **[[content-areas/AI-Factories-Datacenters/Market-Categories/Digital Twins for Critical Infrastructure]]** — Software models used to design, simulate, commission, and operate integrated electrical and mechanical systems.
 - **[[Energy Availability as a Service]]** — Commercial models that package power procurement, generation, interconnection, and facility capacity for data-center customers.
 

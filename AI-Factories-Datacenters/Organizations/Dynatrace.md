@@ -25,8 +25,8 @@ cf_retrieved_source_count: 4
 cf_last_run_retrieval: 2026-10-06T01:31:32.350Z
 ---
 
-[[concepts/Explainers for Tooling/Observability Platforms|Observability Platforms]]
-[[Vocabulary/Observability|Observability]]
+[[content-areas/AI-Factories-Datacenters/Concepts/Observability Platforms|Observability Platforms]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Observability|Observability]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Datacenter Operations|Datacenter Operations]]
 
 # Dynatrace
@@ -41,7 +41,7 @@ Dynatrace provides an AI-powered observability platform combining monitoring, au
 - **AI observability:** Captures prompts, model calls, token usage, evaluations, and downstream application behavior in a single trace. [^o8x2rt]
 - **Application security:** Supports vulnerability monitoring and makes vulnerability data queryable through DQL for dashboards and automated alerting. [^af9rri]
 - **Automation and remediation:** Dynatrace Intelligence supports autonomous investigation and workflows, while Cloud SRE Agent coordinates remediation across AWS, Azure, and Google Cloud. [^z8h5pi]
-- **Developer assistance:** The Dynatrace [[concepts/Explainers for AI/MCP Servers|MCP Servers]] lets AI coding assistants query live observability data about running systems. [^ds7jyr]
+- **Developer assistance:** The Dynatrace [[content-areas/AI-Factories-Datacenters/Concepts/MCP Servers|MCP Servers]] lets AI coding assistants query live observability data about running systems. [^ds7jyr]
 - **Kubernetes instrumentation:** Dynatrace Operator 1.11.0 introduced image-volume-based code-module injection as the recommended instrumentation approach. [^bkhiy6]
 
 ## Screenshots
@@ -52,11 +52,11 @@ No three official screenshots were available in the retrieved results.
 
 As of October 6, 2026,
 
-- **October 1, 2026:** Dynatrace completed its acquisition of Arize, combining Arize’s AI tracing, evaluation, and experimentation with Dynatrace’s broader [[Vocabulary/Observability|Observability]] platform. [^d7f30o]
+- **October 1, 2026:** Dynatrace completed its acquisition of Arize, combining Arize’s AI tracing, evaluation, and experimentation with Dynatrace’s broader [[content-areas/AI-Factories-Datacenters/Vocabulary/Observability|Observability]] platform. [^d7f30o]
 - **September 15, 2026:** Dynatrace announced major enhancements to Dynatrace Intelligence, including Autonomous SRE Agent, Cloud SRE Agent, and no-code Agent Builder capabilities. [^z8h5pi]
 - **September 15, 2026:** Dynatrace Assist began using agentic AI, available tools, and live environment context to investigate and analyze issues. [^cw5ij4]
 - **September 9, 2026:** Dynatrace Intelligence gained agentic workflows for automated problem root-cause analysis, and vulnerability data became queryable through DQL. [^af9rri]
-- **September 8, 2026:** OneAgent 1.347 added tracing for [[Tooling/Software Development/Developer Experience/DevTools/Node.js|Node.js]] applications accessing Azure Cosmos DB through the `@azure/cosmos` package. [^z2bcd0]
+- **September 8, 2026:** OneAgent 1.347 added tracing for [[content-areas/AI-Factories-Datacenters/Toolkit/Node.js|Node.js]] applications accessing Azure Cosmos DB through the `@azure/cosmos` package. [^z2bcd0]
 
 ## Recent Developments
 

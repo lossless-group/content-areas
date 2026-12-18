@@ -22,7 +22,7 @@ for_clients:
   - Edviro
 ---
 
-[[concepts/Explainers for AI/Edge AI|Edge AI]]
+[[content-areas/AI-Factories-Datacenters/Concepts/Edge AI|Edge AI]]
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Colocation Services|Colocation]]
 
@@ -45,7 +45,7 @@ Core features:
 ## Recent Developments
 
 - Cologix reportedly secured a **$1 billion multi-asset development debt facility and $500 million of equity** in July 2026, according to a secondary company-profile source; this was not corroborated by a primary Cologix announcement in the gathered results. [^3zyha3]
-- A September 2026 report stated that [[La Caisse]] provided **CAD 240 million** in senior financing for Cologix’s MTL8 facility in Montréal. [^27ofga]
+- A September 2026 report stated that [[content-areas/AI-Factories-Datacenters/Toolkit/La Caisse|La Caisse]] provided **CAD 240 million** in senior financing for Cologix’s MTL8 facility in Montréal. [^27ofga]
 - A September 2026 industry source described Cologix as operating more than 45 data centers across 12 markets and connecting customers to more than 710 networks and 350 cloud providers; these figures differ from the supplied company metadata, which describes 13 markets. [^q4bjfr]
 
 # History and Origin Story
@@ -103,8 +103,8 @@ It is not positioned as a general-purpose public-cloud platform or a consumer ho
 
 - **[[content-areas/AI-Factories-Datacenters/Organizations/Equinix|Equinix]]:** A major global colocation and interconnection provider competing for enterprise, carrier, and cloud-connectivity workloads. [^7ijwhg]
 - **[[content-areas/AI-Factories-Datacenters/Organizations/Digital Realty]]:** A large digital-infrastructure and data-center operator serving enterprise and cloud customers. [^7ijwhg]
-- **[[Tooling/AI-Toolkit/AI Infrastructure/DataBank]]:** A competing data-center and edge-infrastructure provider identified alongside Cologix in industry coverage. [^72gjgf]
-- **[[Tooling/AI-Toolkit/AI Infrastructure/Flexential]]:** A competing colocation and data-center operator with overlapping enterprise and network-provider use cases. [^72gjgf]
+- **[[content-areas/AI-Factories-Datacenters/Toolkit/DataBank|DataBank]]:** A competing data-center and edge-infrastructure provider identified alongside Cologix in industry coverage. [^72gjgf]
+- **[[content-areas/AI-Factories-Datacenters/Toolkit/Flexential|Flexential]]:** A competing colocation and data-center operator with overlapping enterprise and network-provider use cases. [^72gjgf]
 - **[[content-areas/AI-Factories-Datacenters/Organizations/QTS Data Centers|QTS Data Centers]]:** A competing data-center provider serving large-scale enterprise and hyperscale requirements. [^7ijwhg]
 
 ## Competitor Table

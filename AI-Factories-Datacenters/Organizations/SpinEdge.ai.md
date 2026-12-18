@@ -18,7 +18,7 @@ at_semantic_version: 0.0.0.1
 for_clients:
   - Edviro
 ---
-[[concepts/Explainers for AI/Edge AI|Edge AI]]
-[[Vocabulary/Embedded Systems|Embedded Systems]]
-[[Vocabulary/Data Centers|Data Centers]]
+[[content-areas/AI-Factories-Datacenters/Concepts/Edge AI|Edge AI]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Embedded Systems|Embedded Systems]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Data Centers]]
 [[content-areas/AI-Factories-Datacenters/Market-Categories/On-Demand Compute|On-Demand Compute]]

@@ -24,9 +24,9 @@ cf_retrieved_source_count: 1
 cf_last_run_retrieval: 2026-10-04T00:40:07.879Z
 ---
 
-[[ATP Fund]]
+[[content-areas/AI-Factories-Datacenters/Toolkit/ATP Fund|ATP Fund]]
 [[content-areas/AI-Factories-Datacenters/Topics/Energy Innovators|Energy Innovators]]
-[[concepts/Explainers for AI/On-Site Power Generation|On-Site Power Generation]]
+[[content-areas/AI-Factories-Datacenters/Concepts/On-Site Power Generation|On-Site Power Generation]]
 
 # Giga Energy
 
@@ -38,7 +38,7 @@ The provided source identifies Giga Energy as a manufacturer, developer, and ope
 
 Giga Energy positions itself as a full-stack infrastructure partner for AI projects, combining powered land, electrical equipment, modular data-center systems, and development services. Its stated approach is to reduce deployment time by factory-building and pre-testing major infrastructure before shipment. [^E1] [^hio60m]
 
-- **Turnkey AI data centers:** Giga Energy develops modular [[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|AI-Factory]] [[Vocabulary/Data Centers|Data Centers]] infrastructure from design through energization. [^E1]
+- **Turnkey AI data centers:** Giga Energy develops modular [[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|AI-Factory]] [[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Data Centers]] infrastructure from design through energization. [^E1]
 - **GigaPod compute modules:** Factory-built modules support rapid deployment of AI compute capacity. [^E1]
 - **Integrated power systems:** Its prefabricated system combines power modules, UPS e-houses, and compute modules. [^hio60m]
 - **Manufactured electrical equipment:** Giga Energy builds UL 891 switchboards rated up to 5,000A at 480V in Long Beach, California. [^hio60m]

@@ -17,8 +17,8 @@ at_semantic_version: 0.0.0.1
 
 [[content-areas/AI-Factories-Datacenters/Concepts/Building Automation and Control Systems|Building Automation and Control Systems]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Building Energy Management Systems|Building Energy Management Systems]]
-[[concepts/Sustainability|Sustainability]]
-[[Tooling/AI-Toolkit/AI Infrastructure/Remediation Agents]]
+[[content-areas/AI-Factories-Datacenters/Concepts/Sustainability|Sustainability]]
+[[content-areas/AI-Factories-Datacenters/Toolkit/Remediation Agents|Remediation Agents]]
 
 
 # Defining and Describing Smart Buildings

@@ -18,5 +18,5 @@ at_semantic_version: 0.0.0.1
 site_name: DenseLight Semiconductors
 ---
 [[Sources/Books/Chip War|Chip War]]
-[[Vocabulary/Chip Architectures|Chip Architectures]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Chip Architectures|Chip Architectures]]
 

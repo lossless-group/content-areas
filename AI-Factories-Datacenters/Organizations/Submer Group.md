@@ -21,7 +21,7 @@ cf_last_run_retrieval: 2026-10-04T22:40:14.504Z
 
 [[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|AI Factories]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Datacenter Builders|Datacenter Builders]]
-[[Vocabulary/Data Centers|Datacenters]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Datacenters]]
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]]
 
 # Submer Group
@@ -64,7 +64,7 @@ Core features include industrialized liquid-cooled infrastructure, modular data-
 - **Data-center development and operations** through Rubix Data Centers. [^iziev2]
 - **Powered-land access**, with the group reporting more than 8 GW across the Americas, EMEA, and APAC. [^6d5eqz] [^iziev2]
 
-The architecture spans from site-level land and power through cooling, modular deployment, and compute or cloud services. This makes Submer relevant to [[concepts/Explainers for AI/High-Density Compute|High-Density Compute]] deployments where conventional air cooling and bespoke construction can constrain rack density or deployment schedules. [^6d5eqz] [^iziev2]
+The architecture spans from site-level land and power through cooling, modular deployment, and compute or cloud services. This makes Submer relevant to [[content-areas/AI-Factories-Datacenters/Concepts/High-Density Compute|High-Density Compute]] deployments where conventional air cooling and bespoke construction can constrain rack density or deployment schedules. [^6d5eqz] [^iziev2]
 
 ## Screenshots
 
@@ -80,7 +80,7 @@ As of October 4, 2026,
 
 ## Recent Developments
 
-During the past 90 days, Submer Group announced Corenix as a new modular data-center platform company and appointed Martin Renkis as its CEO. [^6d5eqz] It also consolidated InferX into Radian Arc and announced the €1 billion [[Tooling/AI-Toolkit/Generative AI/Flix AI]] data-center project, which is designed to use liquid cooling without operational water consumption. [^f8xa57] [^iziev2]
+During the past 90 days, Submer Group announced Corenix as a new modular data-center platform company and appointed Martin Renkis as its CEO. [^6d5eqz] It also consolidated InferX into Radian Arc and announced the €1 billion [[content-areas/AI-Factories-Datacenters/Toolkit/Flix AI|Flix AI]] data-center project, which is designed to use liquid cooling without operational water consumption. [^f8xa57] [^iziev2]
 
 # History and Origin Story
 

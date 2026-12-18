@@ -22,7 +22,7 @@ aliases:
 
 
 > [!QUOTE]
-> [Schneider Electric](https://www.se.com/ww/en/), a global energy technology leader, today published new research at  [Climate Week NYC 2026](https://www.climateweeknyc.org/) finding that AI-enabled buildings can cut whole-building energy use by up to 22% against traditional controls. The research highlights annual utility savings as $13,600 to $49,300 per building at current commercial rates, helping organizations reduce operating costs every year with the potential to scale across larger portfolios. The research also finds the carbon avoided is more than 100 times greater than the AI system’s footprint. [[Sources/Events/Climate Week NYC 2026]]
+> [Schneider Electric](https://www.se.com/ww/en/), a global energy technology leader, today published new research at  [Climate Week NYC 2026](https://www.climateweeknyc.org/) finding that AI-enabled buildings can cut whole-building energy use by up to 22% against traditional controls. The research highlights annual utility savings as $13,600 to $49,300 per building at current commercial rates, helping organizations reduce operating costs every year with the potential to scale across larger portfolios. The research also finds the carbon avoided is more than 100 times greater than the AI system’s footprint. [[content-areas/AI-Factories-Datacenters/Sources/Events/Climate Week NYC 2026|Climate Week NYC 2026]]
 
 # Schneider Electric
 
@@ -56,7 +56,7 @@ Schneider Electric sells electrical, automation, control, software, and services
 - **Secure power and data centers:** UPS systems, prefabricated power, data-center infrastructure, and AI-ready solutions. [^1pzkba]
 - **Software and services:** [[content-areas/AI-Factories-Datacenters/Concepts/Energy Intelligence]], operational software, and lifecycle services. [^kkz8as] [^608d8x]
 - **[[content-areas/AI-Factories-Datacenters/Concepts/Smart Buildings|Smart Buildings]]:** Building-management and control technologies designed to improve efficiency and sustainability. [^kkz8as]
-- **[[content-areas/AI-Factories-Datacenters/Concepts/Liquid Cooling Systems|Liquid Cooling Systems]]:** Coolant-distribution units and direct-to-chip systems for high-density AI and [[Vocabulary/Graphics Processing Units|GPU]] environments. [^jscqq7] [^ax36ax]
+- **[[content-areas/AI-Factories-Datacenters/Concepts/Liquid Cooling Systems|Liquid Cooling Systems]]:** Coolant-distribution units and direct-to-chip systems for high-density AI and [[content-areas/AI-Factories-Datacenters/Vocabulary/Graphics Processing Units|GPU]] environments. [^jscqq7] [^ax36ax]
 - **Energy and industrial intelligence:** Architectures connecting electricity, operations, data, software, and AI. [^608d8x]
 
 ## Leadership and People
@@ -87,12 +87,12 @@ As a public company, Schneider Electric’s relevant financial indicators are ma
 - **Energy Management business** — A global portfolio spanning end markets including data centers, led by Olivier Blum before he became CEO. [^w83p2q]
 - **Industrial Automation portfolio** — Automation and control solutions using robotics, AI, IoT, digital tools, machinery, and software. [^w83p2q]
 - **AI-enabled buildings research** — 2026 — Schneider Electric reported that AI-enabled buildings could reduce whole-building energy use by up to 22% against traditional controls. [^kkz8as]
-- **[[concepts/Explainers for AI/AI-Ready Infrastructure|AI-Ready Infrastructure]] [[Vocabulary/Data Centers|data-center]] solutions** — 2026 — The company expanded offerings around prefabricated power, three-phase UPS technologies, liquid cooling, and EcoStruxure software and services. [^1pzkba] [^ax36ax]
+- **[[content-areas/AI-Factories-Datacenters/Concepts/AI-Ready Infrastructure|AI-Ready Infrastructure]] [[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|data-center]] solutions** — 2026 — The company expanded offerings around prefabricated power, three-phase UPS technologies, liquid cooling, and EcoStruxure software and services. [^1pzkba] [^ax36ax]
 - **Motivair liquid-cooling portfolio** — 2026 — Schneider Electric launched a coolant-distribution unit supporting hybrid air- and liquid-cooling architectures for high-density AI data centers. [^jscqq7]
 
 ## Ecosystem and Relationships
 
-- **[[content-areas/AI-Factories-Datacenters/Organizations/AVEVA|AVEVA]], [[ETAP]], RIB, and [[Tooling/AI-Toolkit/AI Infrastructure/Planon Software]]** — Specialized software companies identified by Schneider Electric as part of its energy-technology ecosystem. [^608d8x]
+- **[[content-areas/AI-Factories-Datacenters/Organizations/AVEVA|AVEVA]], [[ETAP]], RIB, and [[content-areas/AI-Factories-Datacenters/Toolkit/Planon Software|Planon Software]]** — Specialized software companies identified by Schneider Electric as part of its energy-technology ecosystem. [^608d8x]
 - **NVIDIA and [[organizations/AMD|AMD]]** — AI ecosystem partners referenced in Schneider Electric’s data-center strategy. [^1pzkba]
 - **Customers, partners, and industry leaders** — Schneider Electric convenes these groups through Innovation Summit events focused on intelligent, efficient, and resilient energy systems. [^2azesf]
 - **Data-center and industrial sectors** — These are major customer and application ecosystems for Schneider Electric’s secure-power, automation, software, and cooling portfolios. [^2azesf] [^1pzkba] [^ax36ax]
@@ -119,7 +119,7 @@ As of 2026-10-04,
 
 - [[content-areas/AI-Factories-Datacenters/Organizations/AVEVA|AVEVA]]
 - [[ETAP]]
-- [[Tooling/AI-Toolkit/AI Infrastructure/Planon Software]]
+- [[content-areas/AI-Factories-Datacenters/Toolkit/Planon Software|Planon Software]]
 - [[NVIDIA]]
 - [[AMD]]
 - [[content-areas/Blue-Economy/Energy Management]]

@@ -20,7 +20,7 @@ at_semantic_version: 0.0.0.1
 
 
 ## Events
-- Pitched at [[Sources/Events/Yotta|Yotta 2026]]
+- Pitched at [[content-areas/AI-Factories-Datacenters/Sources/Events/Yotta|Yotta 2026]]
 
 %%
 **Lossless Twenty CRM: Yotta 2026** (synced 2026-10-04)

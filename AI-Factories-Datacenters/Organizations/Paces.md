@@ -8,7 +8,7 @@ tags: [AI-Factories-Datacenters, Yotta-2026, Grid-Access-Siting-Capacity-Unlock]
 ---
 
 ## Events
-- Attended [[Sources/Events/Yotta|Yotta 2026]]
+- Attended [[content-areas/AI-Factories-Datacenters/Sources/Events/Yotta|Yotta 2026]]
 
 %%
 **Lossless Twenty CRM: Yotta 2026** (synced 2026-10-04)

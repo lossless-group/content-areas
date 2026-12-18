@@ -18,12 +18,12 @@ cf_last_run: 2026-10-04T20:00:01.061Z
 cf_last_run_model: Perplexity sonar-deep-research
 ---
 
-[[concepts/Explainers for AI/AI Cloud Infrastructure|AI Infrastructure]]
-[[concepts/Explainers for AI/AI Cloud Infrastructure|AI Cloud Infrastructure]]
-[[Vocabulary/Cloud Infrastructure|Cloud Infrastructure]]
-[[concepts/Explainers for AI/AI Compute Cloud Providers|AI Compute Cloud Providers]]
-[[Vocabulary/Cloud Storage|Cloud Storage]]
-[[Vocabulary/Data Centers|Data Centers]]
+[[content-areas/AI-Factories-Datacenters/Concepts/AI Cloud Infrastructure|AI Infrastructure]]
+[[content-areas/AI-Factories-Datacenters/Concepts/AI Cloud Infrastructure|AI Cloud Infrastructure]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Cloud Infrastructure|Cloud Infrastructure]]
+[[content-areas/AI-Factories-Datacenters/Concepts/AI Compute Cloud Providers|AI Compute Cloud Providers]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Cloud Storage|Cloud Storage]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Data Centers]]
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]]
 
 # Colocation Services

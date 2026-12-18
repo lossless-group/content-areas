@@ -19,8 +19,8 @@ aliases:
   - Data-center operations
 ---
 
-[[Vocabulary/Data Centers|Datacenters]]
-[[concepts/Explainers for AI/Agentic Observability]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Datacenters]]
+[[content-areas/AI-Factories-Datacenters/Concepts/Agentic Observability|Agentic Observability]]
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Data Center Infrastructure Management Systems|Data Center Infrastructure Management Systems]]
 
 # Snapshot
@@ -29,7 +29,7 @@ _*Datacenter Operations* is the operating layer for keeping physical computing i
 
 > “The data center market has seen explosive funding activity over the last five quarters, with $28.5 billion raised across just nine deals.” [^6lp8fo]
 
-This profile captures the category as of **October 2026**, with emphasis on the convergence of data-center infrastructure, facility operations, [[concepts/Explainers for AI/AI Cloud Infrastructure|AI Infrastructure]], power, cooling, and operational software. It is worth maintaining as a reference card because AI demand is shifting the center of gravity from software-only infrastructure toward scarce physical capacity, while capital is concentrating in operators that can secure power, deploy high-density facilities, and deliver compute at hyperscale.
+This profile captures the category as of **October 2026**, with emphasis on the convergence of data-center infrastructure, facility operations, [[content-areas/AI-Factories-Datacenters/Concepts/AI Cloud Infrastructure|AI Infrastructure]], power, cooling, and operational software. It is worth maintaining as a reference card because AI demand is shifting the center of gravity from software-only infrastructure toward scarce physical capacity, while capital is concentrating in operators that can secure power, deploy high-density facilities, and deliver compute at hyperscale.
 
 # What is this Market Category?
 
@@ -67,13 +67,13 @@ The boundary is disputed at the edges: some operators treat power procurement, d
 
 - The category is crystallizing around the term **[[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|AI Factory]]**: [[content-areas/AI-Factories-Datacenters/Organizations/Phaidra|Phaidra]] describes software agents that coordinate power, cooling, and workload management to maximize computational output per watt, turning operations from passive facility monitoring into active optimization. [^urt2mv]
 
-- **[[Tooling/AI-Toolkit/AI Infrastructure/Crusoe|Crusoe]]’s capital formation** is a defining category event. The company reportedly raised $1.375 billion in a 2025 Series E to expand AI data-center infrastructure, with the round associated with a valuation above $10 billion in secondary coverage. [^xldmq0] [^bpl3rw]
+- **[[content-areas/AI-Factories-Datacenters/Toolkit/Crusoe|Crusoe]]’s capital formation** is a defining category event. The company reportedly raised $1.375 billion in a 2025 Series E to expand AI data-center infrastructure, with the round associated with a valuation above $10 billion in secondary coverage. [^xldmq0] [^bpl3rw]
 
 - The category is also being created through the convergence of operators and energy infrastructure. Funding activity includes power-rich Texas campuses, Nordic AI/HPC facilities, modular AI data centers, and high-density cooling systems, suggesting that the reference implementation is no longer a conventional enterprise data center but an AI-optimized campus. [^tdae6p] [^xldmq0] [^g1o97m]
 
 ## Capital concentration
 
-- Capital has concentrated in **campus-scale operators and AI-compute platforms**. Reported transactions include approximately $12 billion for [[Tooling/AI-Toolkit/AI Infrastructure/Aligned Datacenters]] Data Centers in Q1 2025, $1.38 billion for Crusoe, $1.1 billion for Nscale, and up to $900 million for Applied Digital. [^6lp8fo] [^xldmq0]
+- Capital has concentrated in **campus-scale operators and AI-compute platforms**. Reported transactions include approximately $12 billion for [[content-areas/AI-Factories-Datacenters/Toolkit/Aligned Datacenters|Aligned Datacenters]] Data Centers in Q1 2025, $1.38 billion for Crusoe, $1.1 billion for Nscale, and up to $900 million for Applied Digital. [^6lp8fo] [^xldmq0]
 
 - **Crusoe** is one of the clearest capital-aggregation examples: coverage reports approximately $14.6 billion across six disclosed funding events involving the company, including equity, credit facilities, and project financing. [^6lp8fo]
 

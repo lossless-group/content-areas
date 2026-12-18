@@ -27,10 +27,10 @@ cf_last_run_retrieval: 2026-10-04T20:06:05.693Z
 ---
 
 [[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|Hyperscale Datacenters]]
-[[Vocabulary/Data Centers|Datacenters]]
-[[Vocabulary/Cloud Infrastructure|Cloud Infrastructure]]
-[[concepts/Explainers for AI/AI Cloud Infrastructure|AI Cloud Infrastructure]]
-[[concepts/Explainers for AI/AI Compute Cloud Providers|AI Compute Cloud Providers]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Datacenters]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Cloud Infrastructure|Cloud Infrastructure]]
+[[content-areas/AI-Factories-Datacenters/Concepts/AI Cloud Infrastructure|AI Cloud Infrastructure]]
+[[content-areas/AI-Factories-Datacenters/Concepts/AI Compute Cloud Providers|AI Compute Cloud Providers]]
 
 ## Retrieved sources
 

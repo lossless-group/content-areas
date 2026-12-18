@@ -20,9 +20,9 @@ aliases:
   - OCI
 ---
 
-[[concepts/Explainers for AI/AI Cloud Infrastructure|AI Cloud Infrastructure]]
+[[content-areas/AI-Factories-Datacenters/Concepts/AI Cloud Infrastructure|AI Cloud Infrastructure]]
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]]
-[[concepts/Explainers for AI/AI Compute Cloud Providers|AI Compute Cloud Providers]]
+[[content-areas/AI-Factories-Datacenters/Concepts/AI Compute Cloud Providers|AI Compute Cloud Providers]]
 
 ## Retrieved sources
 
@@ -71,7 +71,7 @@ headquarters:
     total: 331
 ```
 
-Oracle Dyn provides managed Web Application Security, [[Vocabulary/DNS|DNS]], and Email Delivery services powered by a global network to optimize traffic and protect against cyberthreats; deployed as standalone solutions or integrated with Oracle Cloud Infrastructure to deliver resilient, high-performance sites and applications.
+Oracle Dyn provides managed Web Application Security, [[content-areas/AI-Factories-Datacenters/Vocabulary/DNS|DNS]], and Email Delivery services powered by a global network to optimize traffic and protect against cyberthreats; deployed as standalone solutions or integrated with Oracle Cloud Infrastructure to deliver resilient, high-performance sites and applications.
 
 ### Oracle Canada — 
 https://oracle.com/ca-en/index.html [^E3]
@@ -182,11 +182,11 @@ OCI is less suited to small users seeking the simplest developer experience, pur
 
 ## Viable Alternatives
 
-- **[[Tooling/Software Development/Cloud Infrastructure/Amazon Web Services|Amazon Web Services]]:** Broad public-cloud service coverage and a large ecosystem, making it a general-purpose alternative to OCI.
-- **[[Tooling/Software Development/Cloud Infrastructure/Azure|Microsoft Azure]]:** Strong enterprise and Microsoft-stack integration, plus multicloud database cooperation with Oracle.
-- **[[Tooling/Software Development/Cloud Infrastructure/Google Cloud|Google Cloud]]:** Competitive AI, data, and machine-learning infrastructure.
+- **[[content-areas/AI-Factories-Datacenters/Toolkit/Amazon Web Services|Amazon Web Services]]:** Broad public-cloud service coverage and a large ecosystem, making it a general-purpose alternative to OCI.
+- **[[content-areas/AI-Factories-Datacenters/Toolkit/Azure|Microsoft Azure]]:** Strong enterprise and Microsoft-stack integration, plus multicloud database cooperation with Oracle.
+- **[[content-areas/AI-Factories-Datacenters/Toolkit/Google Cloud|Google Cloud]]:** Competitive AI, data, and machine-learning infrastructure.
 - **[[IBM Cloud]]:** Enterprise, regulated-industry, and hybrid-cloud alternative.
-- **[[Tooling/AI-Toolkit/AI Infrastructure/CoreWeave|CoreWeave]]:** Specialized GPU-cloud alternative for AI training and inference.
+- **[[content-areas/AI-Factories-Datacenters/Toolkit/CoreWeave|CoreWeave]]:** Specialized GPU-cloud alternative for AI training and inference.
 
 ## Competitor Table
 
@@ -198,7 +198,7 @@ OCI is less suited to small users seeking the simplest developer experience, pur
 | [IBM Cloud](https://www.ibm.com/cloud) | Hybrid-cloud and regulated-enterprise alternative. |
 | [CoreWeave](https://www.coreweave.com/) | GPU-focused cloud provider targeting AI workloads. |
 
-OCI is naturally relevant to [[concepts/Explainers for AI/AI Compute Cloud Providers|AI Compute Cloud Providers]] because its recent growth is centered on rented GPU capacity and AI data-center infrastructure. [^zhvo7h]
+OCI is naturally relevant to [[content-areas/AI-Factories-Datacenters/Concepts/AI Compute Cloud Providers|AI Compute Cloud Providers]] because its recent growth is centered on rented GPU capacity and AI data-center infrastructure. [^zhvo7h]
 
 
 ***

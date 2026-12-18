@@ -15,7 +15,7 @@ tags:
   - Enterprise-Jobs-To-Be-Done
 ---
 
-[[Vocabulary/SaaS|SaaS]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/SaaS|SaaS]]
 
 
 https://www.fieldpulse.com/features/work-order-management

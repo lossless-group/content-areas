@@ -72,7 +72,7 @@ No reliable source found in the available search results for Climate Group’s t
 ## Milestones and Signature Output
 
 - **RE100 Annual Disclosure Report — 2026** — Reported data from 408 companies and found that members collectively used 59% renewable electricity globally.[^uvtt7b]
-- **[[Sources/Events/Climate Week NYC|Climate Week NYC]] — 2026** — Served as a large-scale convening platform with more than 1,500 events connecting business, government, civil society, and climate advocates.[^mjxlr8]
+- **[[content-areas/AI-Factories-Datacenters/Sources/Events/Climate Week NYC|Climate Week NYC]] — 2026** — Served as a large-scale convening platform with more than 1,500 events connecting business, government, civil society, and climate advocates.[^mjxlr8]
 - **EV100 policy advocacy — 2026** — Coordinated a European business letter urging the EU to preserve ambitious heavy-duty-vehicle carbon standards and accelerate charging infrastructure.[^ot56tk]
 - **Subnational Methane Action Coalition — 2023 onward** — Supported a coalition model linking states, regions, and provinces to methane-reduction efforts in waste and agriculture.[^eija7q]
 - **Blend Better Cement campaign — 2026** — Joined governments, industry groups, and climate organizations advocating broader use of lower-carbon blended cement.[^ok42of]
@@ -121,7 +121,7 @@ As of 2026-10-04,
 
 - [[RE100]]
 - [[EV100]]
-- [[Sources/Events/Climate Week NYC]]
+- [[content-areas/AI-Factories-Datacenters/Sources/Events/Climate Week NYC|Climate Week NYC]]
 - [[Under2 Coalition]]
 - [[Subnational Methane Action Coalition]]
 - [[Blend Better Cement]]

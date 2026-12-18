@@ -66,7 +66,7 @@ As of October 6, 2026,
 ## Recent Developments
 
 - STACK’s Project Jupiter campus in southern New Mexico was affected by flooding in late September 2026. [^qoog3g]
-- A consortium backed by [[vertical-toolkits/Alternatives/Venture-Capital-Firms/BlackRock]] and [[IFM Investors]] reportedly entered exclusive talks for STACK’s Asia-Pacific portfolio; the reported valuation range was $20 billion–$25 billion, and the discussions were not described as finalized. [^njw749]
+- A consortium backed by [[content-areas/AI-Factories-Datacenters/Toolkit/BlackRock|BlackRock]] and [[content-areas/AI-Factories-Datacenters/Toolkit/IFM Investors|IFM Investors]] reportedly entered exclusive talks for STACK’s Asia-Pacific portfolio; the reported valuation range was $20 billion–$25 billion, and the discussions were not described as finalized. [^njw749]
 
 # History and Origin Story
 
@@ -83,9 +83,9 @@ STACK launched in 2019 by combining existing operating data centers in six U.S. 
 | **Total reported funding** | — | **$5.34B** | — [^E1] |
 
 - IPI Partners [^chj456]
-- [[Blue Owl Capital]] [^u39i2j]
-- [[vertical-toolkits/Alternatives/Venture-Capital-Firms/ICONIQ]] Capital [^chj456]
-- [[Iron Point Partners]] affiliate [^chj456]
+- [[content-areas/AI-Factories-Datacenters/Toolkit/Blue Owl Capital|Blue Owl Capital]] [^u39i2j]
+- [[content-areas/AI-Factories-Datacenters/Toolkit/ICONIQ|ICONIQ]] Capital [^chj456]
+- [[content-areas/AI-Factories-Datacenters/Toolkit/Iron Point Partners|Iron Point Partners]] affiliate [^chj456]
 
 ## Notable Team Members
 
@@ -115,7 +115,7 @@ Reported annual revenue: **approximately $197.3 million**. [^E1]
 
 ## Who it's for, who it's not for
 
-STACK is aimed at [[content-areas/AI-Factories-Datacenters/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]], large technology companies, and enterprises needing substantial, scalable data-center capacity through [[concepts/Build-to-Suit Development|Build-to-Suit]], campus, [[content-areas/AI-Factories-Datacenters/Concepts/Colocation Services|Colocation]], or powered-shell arrangements. [^E1]
+STACK is aimed at [[content-areas/AI-Factories-Datacenters/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]], large technology companies, and enterprises needing substantial, scalable data-center capacity through [[content-areas/AI-Factories-Datacenters/Concepts/Build-to-Suit Development|Build-to-Suit]], campus, [[content-areas/AI-Factories-Datacenters/Concepts/Colocation Services|Colocation]], or powered-shell arrangements. [^E1]
 
 It is not positioned as a self-service cloud platform, a small-business hosting provider, or a software product with publicly listed subscription tiers; its offering is physical infrastructure and related facility services. [^E1]
 

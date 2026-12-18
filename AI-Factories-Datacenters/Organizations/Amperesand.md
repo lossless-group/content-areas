@@ -11,11 +11,11 @@ tags:
   - On-Site-Power-Generators
 ---
 [[client-content/Hypernova/Files/Portfolio/Aalo Atomics|Aalo Atomics]]
-[[Vocabulary/Data Centers|Data Centers]]
-[[concepts/Explainers for AI/On-Site Power Generation|On-Site Power Generation]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Data Centers]]
+[[content-areas/AI-Factories-Datacenters/Concepts/On-Site Power Generation|On-Site Power Generation]]
 
 ## Events
-- Attended [[Sources/Events/Yotta|Yotta 2026]]
+- Attended [[content-areas/AI-Factories-Datacenters/Sources/Events/Yotta|Yotta 2026]]
 
 %%
 **Lossless Twenty CRM: Yotta 2026** (synced 2026-10-04)

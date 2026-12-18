@@ -18,7 +18,7 @@ title: Soar AI
 slug: soar-ai
 at_semantic_version: 0.0.0.1
 ---
-[[Tooling/AI-Toolkit/AI Infrastructure/Fireworks AI|Fireworks AI]]
+[[content-areas/AI-Factories-Datacenters/Toolkit/Fireworks AI|Fireworks AI]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Neocloud Operators|Neocloud]]
 
 

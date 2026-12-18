@@ -27,9 +27,9 @@ for_clients:
 [[content-areas/AI-Factories-Datacenters/Organizations/LiquidStack|LiquidStack]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Integrated Electrical and Mechanical Systems|Integrated Electrical and Mechanical Systems]]
 [[concepts/Market-Categories/Heating, Ventilation, and Air Conditioning|HVAC]]
-[[Vocabulary/Graphics Processing Units|GPUs]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Graphics Processing Units|GPUs]]
 [[Direct-to-Chip Liquid Cooling]]
-[[concepts/Regulatory Tailwinds]]
+[[content-areas/AI-Factories-Datacenters/Concepts/Regulatory Tailwinds|Regulatory Tailwinds]]
 
 _Thermal Management is the market for hardware, controls, and software that keep high‑density built environments—especially smart buildings and data centers—within safe temperature and humidity envelopes while minimizing energy use and downtime._  
 _It clusters previously separate niches (HVAC control, building energy management, data center cooling) into a single performance‑critical stack where AI, automation, and advanced cooling methods are now a strategic differentiator._
@@ -37,7 +37,7 @@ _It clusters previously separate niches (HVAC control, building energy managemen
 > "Global data center cooling is projected to reach around USD 68.7 billion by 2035 at a 12.3% CAGR from 2026, while global building energy management systems are forecast to reach about USD 95.7 billion by 2030 at a 15.6% CAGR." [^3dti22] [^6nysw7]
 
 Thermal Management, as scoped here, spans facility‑level cooling and control systems in commercial buildings and data centers, plus the software layers that monitor, optimize, and automate thermal performance, over roughly the 2024–2035 planning horizon. [^0ft83v] [^3dti22] [^6nysw7]  
-It merits a reference card now because both data‑center cooling and building energy‑management markets are scaling rapidly into the tens of billions, with double‑digit [[Vocabulary/Compound Annual Growth Rate|CAGR]]s and a clear shift toward AI‑driven optimization and advanced liquid cooling. [^0ft83v] [^3dti22] [^f66u0q] [^6nysw7]  
+It merits a reference card now because both data‑center cooling and building energy‑management markets are scaling rapidly into the tens of billions, with double‑digit [[content-areas/AI-Factories-Datacenters/Vocabulary/Compound Annual Growth Rate|CAGR]]s and a clear shift toward AI‑driven optimization and advanced liquid cooling. [^0ft83v] [^3dti22] [^f66u0q] [^6nysw7]  
 
 
 # Snapshot
@@ -144,7 +144,7 @@ Incumbents here are large public or PE‑owned companies with global footprints 
 - Honeywell — Offers building‑management systems, comfort controls, industrial automation, and energy‑management solutions, often integrated into large‑scale thermal‑management deployments.
 - [[content-areas/AI-Factories-Datacenters/Organizations/Carrier]] — Global HVAC manufacturer with strong chiller, air‑handling, and building‑controls businesses, a default choice for many large facilities.
 - [[content-areas/AI-Factories-Datacenters/Organizations/Trane Technologies|Trane Technologies]] — Focused on high‑efficiency HVAC systems and controls, widely deployed in commercial buildings and campuses.
-- [[Tooling/AI-Toolkit/AI Infrastructure/Vertiv|Vertiv]] — Data‑center infrastructure specialist supplying cooling equipment (including high‑density and edge systems) alongside power and racks.
+- [[content-areas/AI-Factories-Datacenters/Toolkit/Vertiv|Vertiv]] — Data‑center infrastructure specialist supplying cooling equipment (including high‑density and edge systems) alongside power and racks.
 - Huawei (Enterprise & Cloud Infrastructure) — Provides data‑center infrastructure, including cooling solutions, across telecom and cloud deployments, especially in Asia.
 
 ### Schneider Electric

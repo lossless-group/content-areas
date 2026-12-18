@@ -24,8 +24,8 @@ for_clients:
 > [!QUOTE]
 > "USGBC accelerates and scales the transformation of the built environment. The evolution of [[Leadership in Energy and Environmental Design]] through [LEED v5](https://www.usgbc.org/leed/v5) sets a new standard for sustainable building, pushes boundaries, and creates efficient and extraordinary spaces."
 
-[[concepts/Sustainability|Sustainability]]
-[[concepts/Sustainability Reporting|Sustainability Reporting]]
+[[content-areas/AI-Factories-Datacenters/Concepts/Sustainability|Sustainability]]
+[[content-areas/AI-Factories-Datacenters/Concepts/Sustainability Reporting|Sustainability Reporting]]
 
 # US Green Building Council
 
@@ -54,8 +54,8 @@ USGBC develops and promotes LEED-related systems, convenes the building sector, 
 
 - **LEED:** Certification framework and associated project activity for sustainable buildings and communities. [^ovwe6q]
 - **Education and professional engagement:** Public programming and participation opportunities connected with green-building practice. [^p03x9l]
-- **[[Sources/Events/Greenbuild International Conference & Expo]]:** Industry conference programming, including the 2026 event in New York City. [^4ll8a4]
-- **[[Sources/Events/Green Schools Conference]]:** Conference programming for sustainable schools; the 2027 event was announced for Austin. [^6zyjn9]
+- **[[content-areas/AI-Factories-Datacenters/Sources/Events/Greenbuild International Conference & Expo|Greenbuild International Conference & Expo]]:** Industry conference programming, including the 2026 event in New York City. [^4ll8a4]
+- **[[content-areas/AI-Factories-Datacenters/Sources/Events/Green Schools Conference|Green Schools Conference]]:** Conference programming for sustainable schools; the 2027 event was announced for Austin. [^6zyjn9]
 - **Women in Green:** Annual event and scholarship activity supporting women in the green-building field. [^p03x9l]
 - **Policy advocacy:** Coalition and legislative engagement on data centers, grid reliability, clean energy, and building-certification policy. [^2mzee5]
 
@@ -116,7 +116,7 @@ As of 2026-10-09,
 
 - [[Leadership in Energy and Environmental Design]]
 - [[organizations/Green Building Certification Institute]]
-- [[Sources/Events/Greenbuild International Conference & Expo]]
+- [[content-areas/AI-Factories-Datacenters/Sources/Events/Greenbuild International Conference & Expo|Greenbuild International Conference & Expo]]
 - [[USGBC California]]
 - [[Sierra Club]]
 - [[Natural Resources Defense Council]]

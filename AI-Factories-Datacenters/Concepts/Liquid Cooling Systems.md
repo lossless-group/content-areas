@@ -19,8 +19,8 @@ cf_last_run_model: Perplexity sonar-pro
 ---
 
 
-[[Vocabulary/Graphics Processing Units|GPU Cluster]]
-[[Vocabulary/Data Centers|Datacenters]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Graphics Processing Units|GPU Cluster]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|Datacenters]]
 [[content-areas/AI-Factories-Datacenters/Organizations/Barocal|Barocal]]
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Integrated Design-Build|Integrated Design-Build]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Thermal Management|Thermal Management]]

@@ -17,5 +17,5 @@ tags:
   - Research-as-a-Service
   - Consulting-Group
 ---
-> _Structure Research is an independent research and consulting firm with a special focus on the digital infrastructure market. We specialize in [[Vocabulary/Data Centers|data centres]], hyperscale, cloud, edge, and [[concepts/Explainers for AI/AI Cloud Infrastructure|AI Infrastructure]]. Our team tracks, analyzes and forecasts the future of digital infrastructure service providers worldwide._
+> _Structure Research is an independent research and consulting firm with a special focus on the digital infrastructure market. We specialize in [[content-areas/AI-Factories-Datacenters/Vocabulary/Data Centers|data centres]], hyperscale, cloud, edge, and [[content-areas/AI-Factories-Datacenters/Concepts/AI Cloud Infrastructure|AI Infrastructure]]. Our team tracks, analyzes and forecasts the future of digital infrastructure service providers worldwide._
 

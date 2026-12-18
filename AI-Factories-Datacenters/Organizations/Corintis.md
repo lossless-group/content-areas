@@ -23,7 +23,7 @@ cf_last_run_retrieval: 2026-10-06T03:43:16.462Z
 ---
 
 [[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|AI Factories]]
-[[Vocabulary/Graphics Processing Units|GPU Cluster]]
+[[content-areas/AI-Factories-Datacenters/Vocabulary/Graphics Processing Units|GPU Cluster]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Liquid Cooling Systems|Liquid Cooling]]
 
 ## Retrieved sources
@@ -99,7 +99,7 @@ Corintis is a Lausanne-based EPFL spin-off developing semiconductor cooling thro
 | Corporate round       |  December 1, 2025 |                                           USD 25.0M | Not disclosed [^E1] |
 | **Total**             |                   | **At least USD 49.21M plus undisclosed assistance** |                     |
 
-[[vertical-toolkits/Alternatives/Venture-Capital-Firms/BlueYard Capital]] is associated with Corintis’s Series A coverage, but the available result does not establish that it was the lead investor. [^0rmgw1]
+[[content-areas/AI-Factories-Datacenters/Toolkit/BlueYard Capital|BlueYard Capital]] is associated with Corintis’s Series A coverage, but the available result does not establish that it was the lead investor. [^0rmgw1]
 
 Investors and funding-related organizations identified in the available results:
 

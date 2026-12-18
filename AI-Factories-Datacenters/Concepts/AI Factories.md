@@ -32,11 +32,11 @@ for_clients:
 
 
 
-[[Tooling/AI-Toolkit/Model Producers/SpaceXSI]]
+[[content-areas/AI-Factories-Datacenters/Toolkit/SpaceXSI|SpaceXSI]]
 [[client-content/Hypernova/Files/Portfolio/Aalo Atomics|Aalo Atomics]]
-[[Tooling/AI-Toolkit/AI Infrastructure/Lambda Labs|Lambda Labs]]
-[[Tooling/AI-Toolkit/AI Infrastructure/Modal|Modal]]
-[[Tooling/AI-Toolkit/AI Infrastructure/Amazon Bedrock|Bedrock]]
+[[content-areas/AI-Factories-Datacenters/Toolkit/Lambda Labs|Lambda Labs]]
+[[content-areas/AI-Factories-Datacenters/Toolkit/Modal|Modal]]
+[[content-areas/AI-Factories-Datacenters/Toolkit/Amazon Bedrock|Bedrock]]
 [[content-areas/AI-Factories-Datacenters/Topics/Energy Innovators|Energy Innovators]]
 
 Design > Build > Operate
@@ -71,7 +71,7 @@ E --> F["Business outcomes"]
 
 ## Origins
 
-The phrase has circulated in multiple forms, but one influential academic formulation appeared in research on AI-powered startups that described an AI factory as a way of managing AI processes and enabling broad deployment in a firm. [^vm5yhs] That paper defines an AI factory as a system that “integrates data, algorithms, experimentation, and software infrastructure” and cites a 2020 book by Iansiti and Lakhani as the source of a four-part model: [[Vocabulary/Data Pipelines|Data Pipeline]], algorithm development, experimentation platform, and software infrastructure. [^vm5yhs] In parallel, the term later gained broad popular visibility through [[organizations/Nvidia|NVIDIA]]’s framing of “AI factories” as infrastructure that “manufacture[s] intelligence.” [^zw92qx] [^mv53ft]
+The phrase has circulated in multiple forms, but one influential academic formulation appeared in research on AI-powered startups that described an AI factory as a way of managing AI processes and enabling broad deployment in a firm. [^vm5yhs] That paper defines an AI factory as a system that “integrates data, algorithms, experimentation, and software infrastructure” and cites a 2020 book by Iansiti and Lakhani as the source of a four-part model: [[content-areas/AI-Factories-Datacenters/Vocabulary/Data Pipelines|Data Pipeline]], algorithm development, experimentation platform, and software infrastructure. [^vm5yhs] In parallel, the term later gained broad popular visibility through [[organizations/Nvidia|NVIDIA]]’s framing of “AI factories” as infrastructure that “manufacture[s] intelligence.” [^zw92qx] [^mv53ft]
 
 ## Evolution
 
@@ -95,9 +95,9 @@ The phrase has circulated in multiple forms, but one influential academic formul
 
 One clear case study is the open-source, stack-neutral “AI Factory” workflow in the developer tooling community. The project described itself as a “stack-agnostic” CLI and skill system that analyzes a codebase, installs relevant skills, configures MCP servers, and drives a “spec-driven workflow” for planning, tasks, and commits. [^bpi18o] This use of the term shows how “AI factory” can move beyond data-center hardware and become a metaphor for industrialized software delivery, where the output is repeatable agentic development rather than model hosting alone. [^bpi18o]
 
-A second case is XaasIO’s “Private AI Factory,” which packages inference, RAG, [[concepts/Explainers for AI/AI-ML Pipelines|AI-ML Pipelines]], security, and observability into a managed platform built on upstream open source. [^pez339] Its published reference stack includes vLLM, Kubeflow, Slurm, [[Tooling/AI-Toolkit/AI Programming Frameworks/LangGraph|LangGraph]], [[Tooling/Software Development/Databases/Milvus|Milvus]], OpenWebUI, Feast, Spark, and Kafka, illustrating a modular interpretation of the concept in which the factory is less a single product than an integrated production environment. [^pez339] This shows that the concept has become a practical design pattern for organizations that want control, portability, and vendor neutrality rather than a single monolithic AI appliance. [^pez339]
+A second case is XaasIO’s “Private AI Factory,” which packages inference, RAG, [[content-areas/AI-Factories-Datacenters/Concepts/AI-ML Pipelines|AI-ML Pipelines]], security, and observability into a managed platform built on upstream open source. [^pez339] Its published reference stack includes vLLM, Kubeflow, Slurm, [[content-areas/AI-Factories-Datacenters/Toolkit/LangGraph|LangGraph]], [[content-areas/AI-Factories-Datacenters/Toolkit/Milvus|Milvus]], OpenWebUI, Feast, Spark, and Kafka, illustrating a modular interpretation of the concept in which the factory is less a single product than an integrated production environment. [^pez339] This shows that the concept has become a practical design pattern for organizations that want control, portability, and vendor neutrality rather than a single monolithic AI appliance. [^pez339]
 
-A third case is NVIDIA’s own framing of its AI-factory infrastructure, which presents the factory as a system that “convert[s] energy into tokens” and integrates five layers: energy, chips, infrastructure, models, and applications. [^zw92qx] [^mv53ft] The company’s case-study ecosystem also highlights startups such as [[content-areas/AI-Factories-Datacenters/Organizations/Emerald AI|Emerald AI]], whose software makes AI factories “grid-flexible” by treating [[Vocabulary/Compute in AI ML]] as a controllable load on power networks. [^6uy39p] This illustrates how the concept has evolved from an abstract business metaphor into an infrastructure policy and energy-efficiency framework. [^zw92qx] [^6uy39p]
+A third case is NVIDIA’s own framing of its AI-factory infrastructure, which presents the factory as a system that “convert[s] energy into tokens” and integrates five layers: energy, chips, infrastructure, models, and applications. [^zw92qx] [^mv53ft] The company’s case-study ecosystem also highlights startups such as [[content-areas/AI-Factories-Datacenters/Organizations/Emerald AI|Emerald AI]], whose software makes AI factories “grid-flexible” by treating [[content-areas/AI-Factories-Datacenters/Vocabulary/Compute in AI ML|Compute in AI ML]] as a controllable load on power networks. [^6uy39p] This illustrates how the concept has evolved from an abstract business metaphor into an infrastructure policy and energy-efficiency framework. [^zw92qx] [^6uy39p]
 
 
 ***
