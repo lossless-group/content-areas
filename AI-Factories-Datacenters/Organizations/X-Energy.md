@@ -21,5 +21,5 @@ at_semantic_version: 0.0.0.1
 
 
 https://investclub.sv/x-energy/
-[[concepts/Market-Categories/Small Modular Reactors|Small Modular Reactors]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Small Modular Reactors|Small Modular Reactors]]
 

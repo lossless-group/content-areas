@@ -21,4 +21,4 @@ for_clients:
 [[concepts/Explainers for AI/Edge AI|Edge AI]]
 [[Vocabulary/Embedded Systems|Embedded Systems]]
 [[Vocabulary/Data Centers|Data Centers]]
-[[concepts/Market-Categories/On-Demand Compute|On-Demand Compute]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/On-Demand Compute|On-Demand Compute]]

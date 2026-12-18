@@ -269,7 +269,7 @@ The boundary is disputed at the edges: some operators include on-site generation
 - **[[Immersion Cooling]]** — A mechanical architecture in which servers or components are submerged in dielectric fluid.
 - **[[Data-Center Power Infrastructure]]** — Utility interconnection, generation, transformers, switchgear, UPS, batteries, and distribution systems serving critical compute.
 - **[[concepts/Explainers for AI/High-Density Compute]]** — AI and HPC workloads whose rack power and thermal loads exceed conventional enterprise data-center assumptions.
-- **[[concepts/Market-Categories/Digital Twins for Critical Infrastructure]]** — Software models used to design, simulate, commission, and operate integrated electrical and mechanical systems.
+- **[[content-areas/AI-Factories-Datacenters/Market-Categories/Digital Twins for Critical Infrastructure]]** — Software models used to design, simulate, commission, and operate integrated electrical and mechanical systems.
 - **[[Energy Availability as a Service]]** — Commercial models that package power procurement, generation, interconnection, and facility capacity for data-center customers.
 
 

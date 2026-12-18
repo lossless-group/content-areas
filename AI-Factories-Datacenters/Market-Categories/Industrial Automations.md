@@ -20,7 +20,7 @@ lede: "Factories, mines, and plants are being wired to measure and control thems
 
 
 [[content-areas/AI-Factories-Datacenters/Concepts/Industrial Operations|Industrial Operations]]
-[[concepts/Market-Categories/Manufacturing Automation|Advanced Manufacturing]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Manufacturing Automation|Advanced Manufacturing]]
 [[concepts/Market-Categories/Humanoid Robots|Humanoid Robots]]
 [[vertical-toolkits/IndustrialTech/Protex AI]]
 

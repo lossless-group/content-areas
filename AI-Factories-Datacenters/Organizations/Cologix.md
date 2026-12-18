@@ -23,7 +23,7 @@ for_clients:
 ---
 
 [[concepts/Explainers for AI/Edge AI|Edge AI]]
-[[concepts/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Colocation Services|Colocation]]
 
 ## Retrieved sources

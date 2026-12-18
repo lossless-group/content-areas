@@ -16,7 +16,7 @@ title: "Peak Energy"
 slug: peak-energy
 at_semantic_version: 0.0.0.1
 ---
-[[concepts/Market-Categories/Sodium-Ion Energy Storage]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Sodium-Ion Energy Storage]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Smart Grids|Smart Grids]]
 [[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|AI Factories]]
 [[concepts/Explainers for AI/On-Site Power Generation|On-Site Power Generation]]

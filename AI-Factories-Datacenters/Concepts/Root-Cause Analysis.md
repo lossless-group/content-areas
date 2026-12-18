@@ -66,7 +66,7 @@ It would not be appropriate to treat unrelated industrial-maintenance or manufac
 
 # Defining and Describing Root-Cause Analysis in Agentic DCIMs
 
-- _Root-cause analysis in an agentic [[concepts/Market-Categories/Data Center Infrastructure Management Systems|DCIM]] turns scattered infrastructure signals into a tested explanation—and, when authorized, a corrective action._
+- _Root-cause analysis in an agentic [[content-areas/AI-Factories-Datacenters/Market-Categories/Data Center Infrastructure Management Systems|DCIM]] turns scattered infrastructure signals into a tested explanation—and, when authorized, a corrective action._
 - Root-cause analysis (RCA) is the structured process of identifying the underlying cause of an incident rather than merely treating its visible symptom. [^zq9uvu] In an agentic data-center infrastructure-management (DCIM) system, the process extends across servers, storage, networks, power systems, cooling, batteries, and building-management systems. [^0tjhut]
 - Agentic systems add autonomous reasoning and action: they can correlate telemetry, operational context, historical knowledge, and dependencies; form hypotheses; recommend remediation; and, in some implementations, execute corrective actions. [^0tjhut] [^2fix4d] [^l2uv47]
 - The concept matters because data-center failures are cross-domain: a service degradation may originate in a configuration change, network path, power event, thermal condition, or dependency outside the component that first generated an alert. [^0tjhut] [^0h6zgq]

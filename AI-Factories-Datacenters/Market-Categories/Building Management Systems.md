@@ -20,7 +20,7 @@ portrait_image: https://ik.imagekit.io/xvpgfijuw/Image-Gin/2026-11/Building_Mana
 lede: "Every office tower has a nervous system that runs its air, lights, and locks. AI is about to give it a brain."
 ---
 
-[[concepts/Market-Categories/Physical AI]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Physical AI]]
 [[Facilities Management Software]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Integrated Electrical and Mechanical Systems|Integrated Electrical and Mechanical Systems]]
 [[organizations/BACnet]]

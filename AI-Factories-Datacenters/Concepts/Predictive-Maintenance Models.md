@@ -14,8 +14,8 @@ slug: predictive-maintenance-models
 at_semantic_version: 0.0.1.1
 ---
 
-[[concepts/Market-Categories/Physical AI]]
-[[concepts/Market-Categories/Building Management Systems|Building Management Systems]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Physical AI]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Building Management Systems|Building Management Systems]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Building Energy Management Systems|Building Energy Management Systems]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Integrated Electrical and Mechanical Systems|Integrated Electrical and Mechanical Systems]]
 

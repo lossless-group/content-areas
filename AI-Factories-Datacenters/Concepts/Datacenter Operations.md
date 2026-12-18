@@ -21,7 +21,7 @@ aliases:
 
 [[Vocabulary/Data Centers|Datacenters]]
 [[concepts/Explainers for AI/Agentic Observability]]
-[[concepts/Market-Categories/Data Center Infrastructure Management Systems|Data Center Infrastructure Management Systems]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Data Center Infrastructure Management Systems|Data Center Infrastructure Management Systems]]
 
 # Snapshot
 
@@ -35,7 +35,7 @@ This profile captures the category as of **October 2026**, with emphasis on the 
 
 Datacenter Operations covers the products, services, and operating companies that keep data-center facilities functioning: facility monitoring, infrastructure management, power distribution, cooling, environmental controls, capacity planning, asset management, maintenance, security, remote hands, workload-aware optimization, and the operation of colocation or hyperscale campuses. The customer set includes cloud providers, hyperscalers, enterprises, colocation operators, AI-compute providers, telecommunications companies, governments, and financial institutions.
 
-The software layer commonly includes data-center infrastructure management, or [[concepts/Market-Categories/Data Center Infrastructure Management Systems|DCIM]]; computerized maintenance management; building-management integrations; observability; energy-management systems; workload orchestration; and automation. The physical layer includes electrical systems, generators, UPS equipment, switchgear, cooling systems, racks, cabling, sensors, robotics, and high-density liquid-cooling infrastructure.
+The software layer commonly includes data-center infrastructure management, or [[content-areas/AI-Factories-Datacenters/Market-Categories/Data Center Infrastructure Management Systems|DCIM]]; computerized maintenance management; building-management integrations; observability; energy-management systems; workload orchestration; and automation. The physical layer includes electrical systems, generators, UPS equipment, switchgear, cooling systems, racks, cabling, sensors, robotics, and high-density liquid-cooling infrastructure.
 
 The category includes both **operators** that own or run facilities and **enablers** that sell equipment or software into those facilities. It excludes ordinary enterprise IT operations that do not materially manage physical data-center assets, general cloud application monitoring, and pure data-center construction or real-estate development unless those activities include ongoing operational control.
 

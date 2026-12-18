@@ -14,7 +14,7 @@ lede: "AI data centers are too big and too urgent to build the old way. One firm
 ---
 
 [[Vocabulary/Data Centers|Datacenters]]
-[[concepts/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Datacenter Builders|Datacenter Builders]]
 
 # Snapshot
@@ -218,7 +218,7 @@ These figures are not directly interchangeable. The broader construction reports
 - **Design-Build-Operate** — the adjacent delivery model extending accountability beyond commissioning into facility management and operations.
 - **[[content-areas/AI-Factories-Datacenters/Concepts/Modular Data Centers]]** — prefabricated and repeatable facility architectures intended to compress deployment timelines.
 - **[[content-areas/AI-Factories-Datacenters/Concepts/Liquid Cooling Systems|Liquid Cooling]]** — the [[content-areas/AI-Factories-Datacenters/Concepts/Thermal Management|Thermal-Management]] vocabulary increasingly central to AI-rack design.
-- **[[concepts/Market-Categories/Digital Twins]] and BIM** — the design and coordination systems used to model complex facilities before construction.
+- **[[content-areas/AI-Factories-Datacenters/Market-Categories/Digital Twins]] and BIM** — the design and coordination systems used to model complex facilities before construction.
 - **Data Center Financing Structures** — project finance, joint ventures, infrastructure funds, and debt instruments used to fund AI-campus expansion.
 
 

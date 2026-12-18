@@ -29,8 +29,8 @@ cf_last_run_retrieval: 2026-10-04T22:05:13.115Z
 
 [[content-areas/AI-Factories-Datacenters/Organizations/Integrated Power Services|Integrated Power Services]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Integrated Electrical and Mechanical Systems]]
-[[concepts/Market-Categories/Industrial Automations]]
-[[concepts/Market-Categories/Manufacturing Automation|Manufacturing Automation]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Industrial Automations]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Manufacturing Automation|Manufacturing Automation]]
 [[concepts/Sustainability Reporting|Sustainability Reporting]]
 
 ## Retrieved sources

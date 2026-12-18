@@ -20,7 +20,7 @@ for_clients:
 
 [[client-content/Hypernova/Files/Portfolio/Aalo Atomics|Aalo Atomics]]
 
-[[concepts/Market-Categories/Small Modular Reactors|Small Modular Reactors]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Small Modular Reactors|Small Modular Reactors]]
 
 [[content-areas/AI-Factories-Datacenters/Organizations/Giga Energy|Giga Energy]]
 

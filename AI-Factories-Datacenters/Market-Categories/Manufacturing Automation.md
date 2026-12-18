@@ -28,11 +28,11 @@ lede: "The modern factory runs on controllers, robots, and software, and AI is s
 [[Tooling/AI-Toolkit/AI Interfaces/AI Workspaces/Vertical Wrappers/Sotant AI|Sotant AI]]
 [[Harmony AI]]
 [[concepts/AI-Powered Supply Chains|Supply Chain AI]]
-[[concepts/Market-Categories/Manufacturing Automation|Advanced Manufacturing]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Manufacturing Automation|Advanced Manufacturing]]
 [[organizations/Tesla|Tesla]]
 [[organizations/CATL|CATL]]
 [[organizations/BYD|BYD]]
-[[concepts/Market-Categories/Industrial Automations|Industrial AI]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Industrial Automations|Industrial AI]]
 [[vertical-toolkits/IndustrialTech/Vention]]
 # Manufacturing Automation
 

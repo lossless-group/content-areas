@@ -29,7 +29,7 @@ lede: "Build a living copy of the factory in software, and you can test tomorrow
 [[content-areas/AI-Factories-Datacenters/Concepts/Integrated Electrical and Mechanical Systems|Integrated Electrical and Mechanical Systems]]
 [[lost-in-public/market-maps/The Quest for Better Batteries|The Quest for Better Batteries]]
 [[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|AI Factories]]
-[[concepts/Market-Categories/Manufacturing Automation|Advanced Manufacturing]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Manufacturing Automation|Advanced Manufacturing]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Industrial Operations|Industrial Operations]]
 
 # Snapshot
@@ -259,7 +259,7 @@ The available search results do not provide reliable round-by-round financial da
 - **Industrial IoT** — supplies the sensor, telemetry, connectivity, and event streams that keep operational twins current.
 - **[[Engineering Simulation]] and Multi-Physics Modeling, [[concepts/Explainers for AI/Physics-Based Models|Physics-Based Models]]** — provides the engineering and physics layer used to test scenarios before physical deployment.
 - **Spatial Computing** — supplies 3D interaction, visualization, and spatial reasoning for environments and assets.
-- **[[concepts/Market-Categories/Physical AI]]** — connects digital representations to robots, autonomous systems, and real-world action.
+- **[[content-areas/AI-Factories-Datacenters/Market-Categories/Physical AI]]** — connects digital representations to robots, autonomous systems, and real-world action.
 - **Building Information Modeling** — provides structured building and infrastructure data that often becomes the foundation for built-environment twins.
 - **Industrial DataOps** — contextualizes fragmented operational, engineering, and enterprise data so it can support a usable twin.
 - **[[concepts/Explainers for AI/Synthetic Data|Synthetic Data]]** — generates simulated observations for training AI systems and testing rare or dangerous scenarios.

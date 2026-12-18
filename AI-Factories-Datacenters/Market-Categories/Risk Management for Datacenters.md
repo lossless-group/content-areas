@@ -31,7 +31,7 @@ Operators, investors, and consultants increasingly treat DCIM and adjacent monit
 
 ## Snapshot
 
-The headline story is that [[concepts/Market-Categories/Data Center Infrastructure Management Systems|DCIM]] and DCIM‑software—core enablers of datacenter risk management—have moved from niche tooling to a multi‑billion‑dollar market growing at mid‑teens to >20% CAGR, with nearly every major researcher explicitly linking that growth to risk and uptime concerns. [^rj0d02] [^ve1pld] [^9zj37c] [^opevf8] [^o04w9v] [^hfm1eq] [^9q34gv] [^1t06dx] [^7y2r79]  
+The headline story is that [[content-areas/AI-Factories-Datacenters/Market-Categories/Data Center Infrastructure Management Systems|DCIM]] and DCIM‑software—core enablers of datacenter risk management—have moved from niche tooling to a multi‑billion‑dollar market growing at mid‑teens to >20% CAGR, with nearly every major researcher explicitly linking that growth to risk and uptime concerns. [^rj0d02] [^ve1pld] [^9zj37c] [^opevf8] [^o04w9v] [^hfm1eq] [^9q34gv] [^1t06dx] [^7y2r79]  
 Grand View Research notes that “the growing need for risk mitigation and uptime assurance is fueling market demand” and that DCIM solutions now deliver “predictive analytics, fault detection, and scenario modeling” for proactive failure management. [^o04w9v]  
 
 ---

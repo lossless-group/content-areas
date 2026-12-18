@@ -24,7 +24,7 @@ lede: "Nobody wants to buy a warehouse full of GPUs. Everyone wants to rent one 
 
 [[Vocabulary/Inference in AI|AI Inference]]
 [[concepts/Explainers for AI/AI Cloud Infrastructure|AI Infrastructure]]
-[[concepts/Market-Categories/On-Demand Compute]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/On-Demand Compute]]
 [[concepts/Explainers for AI/AI Cloud Infrastructure|AI Cloud Infrastructure]]
 
 # Snapshot
@@ -41,7 +41,7 @@ On-demand compute provides temporary or contract-based access to processors, mem
 
 The principal customers are AI model companies, enterprises, research institutions, software developers, governments, and data-center operators that need more compute than they own or require flexibility across workload peaks. Providers may sell hourly or usage-based capacity, reserved instances, committed-use contracts, managed clusters, or capacity bundled with software and support. Some also offer financing structures in which hardware is acquired against customer contracts or deployed in dedicated “AI factories.” [1][5][11]
 
-The category includes [[concepts/Market-Categories/On-Demand Compute|GPU-as-a-Service]], AI-optimized [[Vocabulary/Infrastructure as a Service|IaaS]], [[Vocabulary/Bare Metal Servers|Bare Metal]] accelerator clouds, managed training clusters, and increasingly managed inference capacity. It generally excludes the sale of semiconductors themselves, conventional CPU-only public cloud, enterprise-owned compute that is not rented externally, and AI application software that does not expose compute as a service. A hyperscaler’s GPU instances belong in the category when the relevant object being purchased is elastic accelerator capacity, not merely the broader cloud platform.
+The category includes [[content-areas/AI-Factories-Datacenters/Market-Categories/On-Demand Compute|GPU-as-a-Service]], AI-optimized [[Vocabulary/Infrastructure as a Service|IaaS]], [[Vocabulary/Bare Metal Servers|Bare Metal]] accelerator clouds, managed training clusters, and increasingly managed inference capacity. It generally excludes the sale of semiconductors themselves, conventional CPU-only public cloud, enterprise-owned compute that is not rented externally, and AI application software that does not expose compute as a service. A hyperscaler’s GPU instances belong in the category when the relevant object being purchased is elastic accelerator capacity, not merely the broader cloud platform.
 
 The boundary is disputed at two edges: some operators treat hyperscale GPU instances from Amazon Web Services, Microsoft Azure, and Google Cloud as the core of the category, while neocloud advocates define the market around specialized providers such as [[Tooling/AI-Toolkit/AI Infrastructure/CoreWeave|CoreWeave]], [[Tooling/AI-Toolkit/AI Infrastructure/Lambda Labs|Lambda Labs]], Crusoe, and Nebius; similarly, some forecasts include AI-optimized IaaS and inference platforms, while others count only GPU rental revenue. [4][5][15]
 

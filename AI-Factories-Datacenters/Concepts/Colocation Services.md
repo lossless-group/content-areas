@@ -24,7 +24,7 @@ cf_last_run_model: Perplexity sonar-deep-research
 [[concepts/Explainers for AI/AI Compute Cloud Providers|AI Compute Cloud Providers]]
 [[Vocabulary/Cloud Storage|Cloud Storage]]
 [[Vocabulary/Data Centers|Data Centers]]
-[[concepts/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Hyperscale Cloud Providers|Hyperscalers]]
 
 # Colocation Services
 

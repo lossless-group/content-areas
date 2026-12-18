@@ -18,6 +18,6 @@ slug: willow
 at_semantic_version: 0.0.1.1
 ---
 [[content-areas/AI-Factories-Datacenters/Concepts/Building Energy Management Systems|Building Energy Management Systems]]
-[[concepts/Market-Categories/Digital Twins for Critical Infrastructure|Digital Twins for Critical Infrastructure]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Digital Twins for Critical Infrastructure|Digital Twins for Critical Infrastructure]]
 
 

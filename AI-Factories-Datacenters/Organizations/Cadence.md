@@ -15,4 +15,4 @@ date_modified: 2026-10-05
 for_clients:
   - Edviro
 ---
-[[concepts/Market-Categories/Digital Twins for Critical Infrastructure|Digital Twins for Critical Infrastructure]]
+[[content-areas/AI-Factories-Datacenters/Market-Categories/Digital Twins for Critical Infrastructure|Digital Twins for Critical Infrastructure]]
