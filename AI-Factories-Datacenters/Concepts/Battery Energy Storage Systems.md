@@ -17,7 +17,7 @@ for_clients:
   - Laerdal
 ---
 
-[[lost-in-public/market-maps/The Quest for Better Batteries|The Quest for Better Batteries]]
+[[content-areas/AI-Factories-Datacenters/Market-Maps/The Quest for Better Batteries|The Quest for Better Batteries]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Smart Grids|Smart Grids]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Integrated Electrical and Mechanical Systems|Integrated Electrical and Mechanical Systems]]
 

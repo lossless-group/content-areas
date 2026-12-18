@@ -230,7 +230,7 @@ The supplied search results do not provide sufficiently reliable round dates, to
 
 - **Embodied AI** — the broader technical concept covering AI systems that learn and act through physical bodies and environments.
 - **Robot Foundation Models** — reusable models intended to control multiple robot types and perform many tasks.
-- **[[concepts/Market-Categories/Humanoid Robots|Humanoid Robotics]]** — the most visible physical-AI form factor and a major destination for current capital.
+- **[[content-areas/AI-Factories-Datacenters/Market-Categories/Humanoid Robots|Humanoid Robotics]]** — the most visible physical-AI form factor and a major destination for current capital.
 - **[[content-areas/AI-Factories-Datacenters/Market-Categories/Industrial Automations|Industrial Automation]]** — the incumbent market where physical AI must prove reliability, safety, and return on investment.
 - **Autonomous Mobile Robots** — adjacent warehouse, factory, hospital, delivery, and cleaning systems already operating in commercial environments.
 - **Simulation-to-Real Transfer** — the technique of training or validating robotic behavior in simulated environments before deployment in the physical world.

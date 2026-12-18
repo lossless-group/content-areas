@@ -27,7 +27,7 @@ lede: "Build a living copy of the factory in software, and you can test tomorrow
 [[content-areas/AI-Factories-Datacenters/Concepts/Thermal Management|Thermal Management]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Smart Buildings|Smart Buildings]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Integrated Electrical and Mechanical Systems|Integrated Electrical and Mechanical Systems]]
-[[lost-in-public/market-maps/The Quest for Better Batteries|The Quest for Better Batteries]]
+[[content-areas/AI-Factories-Datacenters/Market-Maps/The Quest for Better Batteries|The Quest for Better Batteries]]
 [[content-areas/AI-Factories-Datacenters/Concepts/AI Factories|AI Factories]]
 [[content-areas/AI-Factories-Datacenters/Market-Categories/Manufacturing Automation|Advanced Manufacturing]]
 [[content-areas/AI-Factories-Datacenters/Concepts/Industrial Operations|Industrial Operations]]

@@ -22,7 +22,7 @@ slug: energy-storage
 at_semantic_version: 0.0.0.1
 ---
 
-[[lost-in-public/market-maps/The Quest for Better Batteries|The Quest for Better Batteries]]
+[[content-areas/AI-Factories-Datacenters/Market-Maps/The Quest for Better Batteries|The Quest for Better Batteries]]
 
 [[organizations/CATL|CATL]]
 
